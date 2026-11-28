@@ -4,38 +4,51 @@
 
 - **AI** – Artificial intelligence (engl.)  
   Künstliche Intelligenz (KI)
+
 - **CFG** – Classifier Free Guidance (engl.)  
   Gibt an, wie stark der Prompt beachtet werden soll. Niedriger Wert = wenig Beachtung; hoher Wert = hohe Beachtung
 - **CLIP** – Contrastive Language–Image Pre-training (engl.)  
   Zu Deutsch etwa „kontrastives Vorab-Training von Sprache und Bildern“. – Ein KI-Modell, das Bilder und Text so verbindet, dass es bewerten kann, wie gut eine Beschreibung zu einem Bild passt.
+
 - **DiT** – Diffusion Transformer (engl.)  
   Architektur, die Diffusionsmodelle mit Transformer-Netzwerken kombiniert
+
 - **GGUF** – (GGML Universal File; GPT-Generated Unified Format) (engl.)  
   Binäres Dateiformat, das sowohl Tensoren als auch Metadaten in einer einzigen Datei speichert und für das schnelle Speichern und Laden von Modelldaten konzipiert ist.
+
 - **Inferenz** –  
   KI-Inferenz bedeutet, dass ein trainiertes Modell die aus seinen Trainingsdaten gelernten Muster anwendet, um die korrekte Ausgabe für eine gegebene Eingabe abzuleiten.
+
 - **LLM** – Large Language Model (engl.)  
   Großes Sprachmodell; die Software-Umsetzung eines mathematischen Sprachmodells, dessen Hauptstärke im Erstellen von Texten liegt
 - **LoRA** – Low-Rank Adaptation (engl.)  
   Methode zur effizienten Feinabstimmung maschineller Lernmodelle (Fine-Tuning)
+
 - **MCP** – Model Context Protocol (engl.)  
   Offener Standard, der dafür sorgt, dass Sprachmodelle auf einheitliche Weise auf externe Tools, Daten und Dienste zugreifen können
 - **MoE** – Mixture of Experts (engl.) (zu deutsch Expertenmischung)  
   Architektur für große KI-Modelle, bei der viele spezialisierte Teilnetze existieren, aber für jede Eingabe nur wenige davon tatsächlich aktiviert werden.
 - **MTP** – Multi-Token Prediction (engl.)  
   bedeutet, dass ein KI-Modell mehrere nächste Wörter auf einmal vorhersagt, statt sie einzeln zu erzeugen.
+  Der Vorteil ist, dass die KI oft schneller Text erzeugen kann; der Nachteil ist, dass falsche Vorhersagen sich auf die folgenden Wörter auswirken können.
 - **NCM** - Next-Concept Modeling  
   Eine Methode, mit der KI Texte Schritt für Schritt vom groben Inhalt bis zu den genauen Formulierungen erzeugt. Statt Wort für Wort zu schreiben, sagt sie mehrere Textbausteine gleichzeitig voraus und fügt nach und nach mehr Details hinzu.
+
 - **Prompt** (engl.) – (zu deutsch u. a. Anweisung)  
   Der Prompt fungiert bei generativen KI-Modellen als zentrale Handlungsaufforderung, die festlegt, was das Modell erstellen soll.
+
 - **Quantisierung** –
   Bei KI-Modellen werden die Zahlenwerte des Modells, vor allem seine Gewichte und teils die Aktivierungen, mit weniger Bits gespeichert und gerechnet.
+
 - **RAG** – Retrieval-Augmented Generation (engl.)  
   bedeutet, dass eine KI passende Informationen aus Quellen abruft und sie nutzt, um eine bessere Antwort zu erstellen.
+
 - **Seed** (engl.) – (zu deutsch Saat oder [pflanzlicher] Samen)  
   Startwert für einen Pseudozufallszahlenalgorithmus
+
 - **TTS** – Text-to-Speach (engl.) (zu deutsch Text-zu-Sprache)  
   Künstliche Erzeugung der menschlichen Sprechstimme (Sprachsynthese) anhand von Text
+
 - **VAE** – Variational Autoencoder (engl.)  
   Variational Autoencoder können neue Daten erzeugen, weil sie nicht starr Daten auswendig lernen, sondern verstehen, nach welchen statistischen Wahrscheinlichkeiten diese aufgebaut sind.
 
