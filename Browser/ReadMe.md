@@ -97,6 +97,21 @@ Das Burger-Menü ☰ (Drei-Striche-Menü) befindet sich typischerweise in der re
 
 ---
 
+## Startpage als Suchmaschine manuell hinzufügen
+
+
+Such-String:
+
+```
+https://www.startpage.com/sp/search?query=%s
+```
+
+Suchvorschlags-URL: 
+
+```
+https://www.startpage.com/osuggestions?q=%s
+```
+
 ## Einstellungen des Browsers für erhöhte Sicherheit und Privatsphäre
 
 ### DNS over HTTPS (DoH) manuell einrichten
