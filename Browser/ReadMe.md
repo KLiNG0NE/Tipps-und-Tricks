@@ -310,10 +310,15 @@ Website: [returnyoutubedislike.com](https://returnyoutubedislike.com/ "returnyou
 * whichbrowser: [whichbrowser.net](https://whichbrowser.net/) (engl.)
 
 ### Sicherheits-/Privacy-Test ###
-* BrowserAudit: [browseraudit.com](https://browseraudit.com/)
-* Cover Your Tracks: [coveryourtracks.eff.org](https://coveryourtracks.eff.org/)
 
-https://browserleaks.com/webrtc
+* BrowserAudit: [browseraudit.com](https://browseraudit.com/ "https://browseraudit.com")
+* Cover Your Tracks: [coveryourtracks.eff.org](https://coveryourtracks.eff.org/ "https://coveryourtracks.eff.org")
+* Browserleaks: [browserleaks.com](https://browserleaks.com/ "https://browserleaks.com")
+
+### Benchmark
+
+* UFO Test: Multipöe Framerates [testufo.com](https://testufo.com/ "https://testufo.com")
+
 ---
 
 [KLiNG0NE](https://github.com/KLiNG0NE/) / [Tipps-und-Tricks](https://github.com/KLiNG0NE/Tipps-und-Tricks/) / [Browser](https://github.com/KLiNG0NE/Tipps-und-Tricks/blob/main/Browser/ReadMe.md)
