@@ -31,4 +31,9 @@ sudo flatpak install flathub io.github.ungoogled_software.ungoogled_chromium
 flatpak run io.github.ungoogled_software.ungoogled_chromium
 ```
 
+### Alias anlegen
 
+```
+echo "alias chromium='flatpak run io.github.ungoogled_software.ungoogled_chromium'" >> ~/.bashrc
+source ~/.bashrc
+```
