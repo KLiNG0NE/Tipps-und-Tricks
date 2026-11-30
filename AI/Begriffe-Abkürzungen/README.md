@@ -43,7 +43,7 @@ Glossar mit Begriffen und Abkürzungen rund um das Thema Künstliche Intelligenz
 - **Prompt** (engl.) – (zu deutsch: u. a. Anweisung)  
   Der Prompt fungiert bei generativen KI-Modellen als zentrale Handlungsaufforderung, die festlegt, was das Modell erstellen soll.
 ---
-- **Quantisierung** –
+- **Quantisierung** –  
   Bei KI-Modellen werden die Zahlenwerte des Modells, vor allem seine Gewichte und teils die Aktivierungen, mit weniger Bits gespeichert und gerechnet.
 ---
 - **RAG** – Retrieval-Augmented Generation (engl.) (zu deutsch etwa: Abfragegestützte Generierung)  
