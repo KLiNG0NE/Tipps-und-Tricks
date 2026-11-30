@@ -314,6 +314,7 @@ Website: [returnyoutubedislike.com](https://returnyoutubedislike.com/ "returnyou
 * BrowserAudit: [browseraudit.com](https://browseraudit.com/ "https://browseraudit.com")
 * Cover Your Tracks: [coveryourtracks.eff.org](https://coveryourtracks.eff.org/ "https://coveryourtracks.eff.org")
 * Browserleaks: [browserleaks.com](https://browserleaks.com/ "https://browserleaks.com")
+* Am I Unique?: [amiunique.org](https://amiunique.org/)
 
 ### Benchmark
 
