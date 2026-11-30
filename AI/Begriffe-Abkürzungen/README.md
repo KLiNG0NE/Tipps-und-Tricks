@@ -18,7 +18,7 @@
 - **GGUF** – (GGML Universal File; GPT-Generated Unified Format) (engl.)  
   Binäres Dateiformat, das sowohl Tensoren als auch Metadaten in einer einzigen Datei speichert und für das schnelle Speichern und Laden von Modelldaten konzipiert ist.
 
-- **Inferenz** –  
+- **Inferenz** – (von lateinisch *inferre* „hineintragen“; „folgern“, „schließen“)  
   KI-Inferenz bedeutet, dass ein trainiertes Modell die aus seinen Trainingsdaten gelernten Muster anwendet, um die korrekte Ausgabe für eine gegebene Eingabe abzuleiten.
 
 - **LLM** – Large Language Model (engl.)  
