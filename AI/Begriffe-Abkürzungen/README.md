@@ -4,6 +4,8 @@
 
 - **AI** – Artificial intelligence (engl.)  
   Künstliche Intelligenz (KI)
+- **ASR** – Automatic Speech Recognition (engl.)  
+  Automatische Spracherkennung
 
 - **CFG** – Classifier Free Guidance (engl.)  
   Gibt an, wie stark der Prompt beachtet werden soll. Niedriger Wert = wenig Beachtung; hoher Wert = hohe Beachtung
