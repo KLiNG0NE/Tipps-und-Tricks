@@ -19,7 +19,6 @@ sudo apt install flatpak
 sudo flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
 ```
 
-
 ### ungoogled-chromium installieren
 ```
 sudo flatpak install flathub io.github.ungoogled_software.ungoogled_chromium
@@ -36,4 +35,10 @@ flatpak run io.github.ungoogled_software.ungoogled_chromium
 ```
 echo "alias chromium='flatpak run io.github.ungoogled_software.ungoogled_chromium'" >> ~/.bashrc
 source ~/.bashrc
+```
+
+### ungoogled-chromium aktualisieren
+
+```
+sudo flatpak update io.github.ungoogled_software.ungoogled_chromium
 ```
