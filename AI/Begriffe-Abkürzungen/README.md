@@ -36,6 +36,7 @@ Glossar mit Begriffen und Abkürzungen rund um das Thema Künstliche Intelligenz
 - **MTP** – Multi-Token Prediction (engl.) (zu deutsch etwa: Vorhersage mit mehreren Token)  
   bedeutet, dass ein KI-Modell mehrere nächste Wörter auf einmal vorhersagt, statt sie einzeln zu erzeugen.
   Der Vorteil ist, dass die KI oft schneller Text erzeugen kann; der Nachteil ist, dass falsche Vorhersagen sich auf die folgenden Wörter auswirken können.
+---
 - **NCM** - Next-Concept Modeling  
   Eine Methode, mit der KI Texte Schritt für Schritt vom groben Inhalt bis zu den genauen Formulierungen erzeugt. Statt Wort für Wort zu schreiben, sagt sie mehrere Textbausteine gleichzeitig voraus und fügt nach und nach mehr Details hinzu.
 ---
@@ -50,7 +51,7 @@ Glossar mit Begriffen und Abkürzungen rund um das Thema Künstliche Intelligenz
 ---
 - **Seed** (engl.) – (zu deutsch Saat oder [pflanzlicher] Samen)  
   Startwert für einen Pseudozufallszahlenalgorithmus
-- **STT** – Speach-to-Text (engl.) (zu deutsch: Sprache-zu-Text)
+- **STT** – Speach-to-Text (engl.) (zu deutsch: Sprache-zu-Text)  
   wandelt (gesprochene) Sprache in Text um
 ---
 - **TTS** – Text-to-Speach (engl.) (zu deutsch: Text-zu-Sprache)  
