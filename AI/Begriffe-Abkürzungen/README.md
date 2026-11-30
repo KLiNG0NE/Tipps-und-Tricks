@@ -8,7 +8,7 @@ Glossar mit Begriffen und Abkürzungen rund um das Thema Künstliche Intelligenz
 - **AI** – Artificial intelligence (engl.)  
   Künstliche Intelligenz (KI)
 - **ASR** – Automatic Speech Recognition (engl.)  
-  Automatische Spracherkennung
+  Automatische Erkennung (gesprochener) Sprache
 ---
 - **CFG** – Classifier Free Guidance (engl.)  
   Gibt an, wie stark der Prompt beachtet werden soll. Niedriger Wert = wenig Beachtung; hoher Wert = hohe Beachtung
@@ -21,7 +21,7 @@ Glossar mit Begriffen und Abkürzungen rund um das Thema Künstliche Intelligenz
 - **GGUF** – (GGML Universal File; GPT-Generated Unified Format) (engl.)  
   Binäres Dateiformat, das sowohl Tensoren als auch Metadaten in einer einzigen Datei speichert und für das schnelle Speichern und Laden von Modelldaten konzipiert ist.
 ---
-- **Inferenz** – (von lateinisch *inferre* „hineintragen“; „folgern“, „schließen“)  
+- **Inferenz** – (von lateinisch: *inferre* „hineintragen“; „folgern“, „schließen“)  
   KI-Inferenz bedeutet, dass ein trainiertes Modell die aus seinen Trainingsdaten gelernten Muster anwendet, um die korrekte Ausgabe für eine gegebene Eingabe abzuleiten.
 ---
 - **LLM** – Large Language Model (engl.)  
@@ -31,15 +31,15 @@ Glossar mit Begriffen und Abkürzungen rund um das Thema Künstliche Intelligenz
 ---
 - **MCP** – Model Context Protocol (engl.)  
   Offener Standard, der dafür sorgt, dass Sprachmodelle auf einheitliche Weise auf externe Tools, Daten und Dienste zugreifen können
-- **MoE** – Mixture of Experts (engl.) (zu deutsch Expertenmischung)  
+- **MoE** – Mixture of Experts (engl.) (zu deutsch: Expertenmischung)  
   Architektur für große KI-Modelle, bei der viele spezialisierte Teilnetze existieren, aber für jede Eingabe nur wenige davon tatsächlich aktiviert werden.
-- **MTP** – Multi-Token Prediction (engl.)  
+- **MTP** – Multi-Token Prediction (engl.) (zu deutsch etwa: Vorhersage mit mehreren Token)  
   bedeutet, dass ein KI-Modell mehrere nächste Wörter auf einmal vorhersagt, statt sie einzeln zu erzeugen.
   Der Vorteil ist, dass die KI oft schneller Text erzeugen kann; der Nachteil ist, dass falsche Vorhersagen sich auf die folgenden Wörter auswirken können.
 - **NCM** - Next-Concept Modeling  
   Eine Methode, mit der KI Texte Schritt für Schritt vom groben Inhalt bis zu den genauen Formulierungen erzeugt. Statt Wort für Wort zu schreiben, sagt sie mehrere Textbausteine gleichzeitig voraus und fügt nach und nach mehr Details hinzu.
 ---
-- **Prompt** (engl.) – (zu deutsch u. a. Anweisung)  
+- **Prompt** (engl.) – (zu deutsch: u. a. Anweisung)  
   Der Prompt fungiert bei generativen KI-Modellen als zentrale Handlungsaufforderung, die festlegt, was das Modell erstellen soll.
 ---
 - **Quantisierung** –
@@ -50,8 +50,10 @@ Glossar mit Begriffen und Abkürzungen rund um das Thema Künstliche Intelligenz
 ---
 - **Seed** (engl.) – (zu deutsch Saat oder [pflanzlicher] Samen)  
   Startwert für einen Pseudozufallszahlenalgorithmus
+- **STT** – Speach-to-Text (engl.) (zu deutsch: Sprache-zu-Text)
+  wandelt (gesprochene) Sprache in Text um
 ---
-- **TTS** – Text-to-Speach (engl.) (zu deutsch Text-zu-Sprache)  
+- **TTS** – Text-to-Speach (engl.) (zu deutsch: Text-zu-Sprache)  
   Künstliche Erzeugung der menschlichen Sprechstimme (Sprachsynthese) anhand von Text
 ---
 - **VAE** – Variational Autoencoder (engl.)  
