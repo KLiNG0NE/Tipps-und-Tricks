@@ -46,7 +46,7 @@ Glossar mit Begriffen und Abkürzungen rund um das Thema Künstliche Intelligenz
 - **Quantisierung** –
   Bei KI-Modellen werden die Zahlenwerte des Modells, vor allem seine Gewichte und teils die Aktivierungen, mit weniger Bits gespeichert und gerechnet.
 ---
-- **RAG** – Retrieval-Augmented Generation (engl.)  
+- **RAG** – Retrieval-Augmented Generation (engl.) (zu deutsch etwa: Abfragegestützte Generierung)  
   bedeutet, dass eine KI passende Informationen aus Quellen abruft und sie nutzt, um eine bessere Antwort zu erstellen.
 ---
 - **Seed** (engl.) – (zu deutsch Saat oder [pflanzlicher] Samen)  
