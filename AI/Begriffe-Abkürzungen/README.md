@@ -43,6 +43,8 @@ Glossar mit Begriffen und Abkürzungen rund um das Thema Künstliche Intelligenz
 - **Prompt** (engl.) – (zu deutsch: u. a. Anweisung)  
   Der Prompt fungiert bei generativen KI-Modellen als zentrale Handlungsaufforderung, die festlegt, was das Modell erstellen soll.
 ---
+- **QAT** – Quantization Aware Training  
+  Bei dieser Technik wird das Model bereits mit Quantisierung trainiert, statt ein fertiges Model im Nachhinein zu quantisieren.
 - **Quantisierung** –  
   Bei KI-Modellen werden die Zahlenwerte des Modells, vor allem seine Gewichte und teils die Aktivierungen, mit weniger Bits gespeichert und gerechnet. – Vorteil: Geringerer Speicher- und Rechenbedarf; Nachteil: Geringere Genaugkeit
 ---
