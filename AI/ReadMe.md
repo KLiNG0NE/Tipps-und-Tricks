@@ -66,7 +66,7 @@ Mit diesen Programmen ist es besonders einfach, den Einstig in die Welt der AI z
 
 * [LM Studio](https://lmstudio.ai/download)  
   LLMs auf dem Computer ausprobieren. Chat-Oberfläche und programmierbare API.
-* [LM Studio Bionic](https://lmstudio.ai/download)  
+* [LM Studio Bionic](https://lmstudio.ai/)  
   Ein Agent, der für offene Modelle entwickelt wurde. Von Grund auf lokal. Entwickelt für Kreativität, Arbeit und Programmierung.
 * [Stability Matrix](https://github.com/LykosAI/StabilityMatrix)  
   Oberfläche zum Installieren verschiedener Bildgeneratoren.
@@ -84,6 +84,8 @@ Mit diesen Programmen ist es besonders einfach, den Einstig in die Welt der AI z
   LLMs, Diffusionsmodelle für Bilder und Videos, MLX-, GGUF- und Audiomodelle ausführen, trainieren und bereitstellen.
 * [Jan](https://www.jan.ai/ "https://www.jan.ai")  
   Lokale KI
+* [Strata](https://github.com/Niko1221/Strata)  
+  Kann besonders große Modelle auf Grafikkarten betreiben, die eigentlich dafür zu wenig Speicher besitzen. Schnelle Token-Generierung.
 
 ---
 
