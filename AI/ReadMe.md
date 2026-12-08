@@ -103,8 +103,22 @@ Mit diesen Programmen ist es besonders einfach, den Einstig in die Welt der AI z
 
 ## Models
 
-- [Teuken 7B](https://www.iais.fraunhofer.de/de/branchen-themen/themen/generative-ki/opengpt-x.html)
-- [Kolibri](https://huggingface.co/Aleph-Alpha/Kolibri-1)
+Europäische/deutsche Open-Weight-Modelle
+
+| Model                | Website                                          | Modelcard                                  | Anmerkungen                               |
+|----------------------|:------------------------------------------------:|:------------------------------------------:|-------------------------------------------|
+| Bienenelfe 1.1 GGUF  | [aleph-alpha.com][aleph-alpha.com]               | [Bienenelfe 1.1 GGUF][Bienenelfe 1.1 GGUF] | GGUF-Version von *Bienenelfe 1.1*         |
+| Bienenelfe 1.1       | [aleph-alpha.com][aleph-alpha.com]               | [Bienenelfe 1.1][Bienenelfe 1.1]           | Aktualisierte Version von *Bienenelfe 1.* |
+| Bienenelfe 1         | [aleph-alpha.com][aleph-alpha.com]               | [Bienenelfe 1][Bienenelfe 1]               | Ursprünglich *Kolibri 1*                  |
+| Kolibri 1            | [aleph-alpha.com][aleph-alpha.com]               | [Kolibri-1][Kolibri-1]                     |                                           |
+| Teuken 7B            | [www.iais.fraunhofer.de][www.iais.fraunhofer.de] |                                            |                                           |
+
+[www.iais.fraunhofer.de]: https://www.iais.fraunhofer.de/de/branchen-themen/themen/generative-ki/opengpt-x.html "https://www.iais.fraunhofer.de"
+[aleph-alpha.com]: https://aleph-alpha.com/bienenelfe/ "https://aleph-alpha.com"
+[Bienenelfe 1.1]: https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1 "https://huggingface.co"
+[Bienenelfe 1.1 GGUF]: https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1-GGUF "https://huggingface.co"
+[Bienenelfe 1]: https://huggingface.co/Aleph-Alpha/Bienenelfe-1 "https://huggingface.co"
+[Kolibri-1]: https://huggingface.co/Aleph-Alpha/Kolibri-1 "https://huggingface.co"
 
 ### Model-Info
 
