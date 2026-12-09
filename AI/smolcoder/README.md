@@ -1,0 +1,80 @@
+
+# smolcoder
+
+## smol --help
+```
+smol --help
+
+smolcoder v0.11.0 — a smol, zero-config coding agent for local models.
+
+Detects Ollama, LM Studio, oMLX and MTPLX on this computer automatically — any
+port, Docker containers included. Models on other machines: /models → "Find models on
+another machine" searches your network or takes an address, and remembers it.
+
+Usage:
+  smol [workspace] [options]
+
+Options:
+  -m, --mode <ro|edit|bypass>  ro: read files only. edit: read/write files and run
+                               commands inside the workspace; anything reaching
+                               outside it asks y/n. bypass: no approvals at all.
+  --model <name>               pick a model by (partial) name
+  --ctx <tokens>               force a context window (Ollama: sends num_ctx)
+  --verify <command>           headless acceptance gate; automatically repair failures
+  --verify-attempts <count>     maximum acceptance checks (default 6; requires --verify)
+  --effort <level>             reasoning effort: off, low, medium, high, default
+  --web [port]                 browser UI (default port 7433): a sidebar of your
+                               workspaces and sessions, an embedded browser and
+                               terminal panel. Run it from anywhere; a second
+                               smol --web adds its folder to the running UI.
+  -p, --print "<prompt>"       headless: run a single prompt and exit
+  -h, --help                   this help
+  -v, --version                version
+
+Commands:
+  Model
+    /models [arg]         Switch model · star favorites · add models from other machines (F2: next recent)
+    /mode [arg]           Set mode (ro / edit / bypass) (shift+tab)
+    /effort [arg]         Set reasoning effort (remembered per model)
+  Session
+    /sessions             Resume an earlier session in this workspace
+    /undo                 Undo the last turn's file changes and messages
+    /clear                Start a new conversation
+    /compact              Compact the conversation now
+    /context              Show context usage
+    /plan                 Show the agent's plan
+  Tasks
+    /tasks                List background tasks
+    /logs [arg]           Show task output — /logs t1
+    /stop [arg]           Stop a background task — /stop t1
+  General
+    /commands [arg]       List or create custom commands — /commands new
+    /update               Update smolcoder to the latest version, then restart
+    /update-check [arg]   Turn update notices on or off
+    /help                 Show commands and keys
+    /exit                 Quit smolcoder (web: close this session)
+
+Keyboard:
+  shift+tab           cycle mode (read-only → edit → bypass permissions)
+  ctrl+p              command palette (web: ctrl+k)
+  F2                  next recent model
+  ctrl+r              search prompt history
+  ctrl+j / alt+enter  newline (Windows Terminal keeps alt+enter for fullscreen)
+  @                   mention a file
+  esc                 interrupt a running turn · esc esc clears the draft (↑ restores it)
+  ctrl+o              show / hide full reasoning
+  ctrl+l              clear the screen
+  ctrl+f in pickers   star a model (favorites)
+  ctrl+c ×2           quit
+
+Custom commands: /commands new saves a prompt template you then run as /name
+(this workspace or all of them). Sessions are saved; /sessions resumes one.
+```
+
+---
+
+Weitere Infos:
+
+https://smolcoder.dev/
+
+---
