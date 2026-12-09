@@ -5,7 +5,7 @@ Ein kleines Programmier-Tool für die Modelle, die bereits auf dem eigenen Rechn
 
 Ist **Ollama** oder **LM Studio** installiert? Dann genügen zwei Befehle für einem KI-Co-Programmierer, der den Code liest, Dateien bearbeitet, Tests ausführt und den Entwicklungsserver startet. *Kein API-Schlüssel. Keine Konfigurationsdatei. Keine Cloud.*
 
-## smolcoder starten
+## smolcoder web UI starten
 
 Mit der Anweisung
 
@@ -13,16 +13,18 @@ Mit der Anweisung
 smol --web
 ```
 
-wird ein Webserver gestertet,  der mit der angegebenen Adresse aufgerufen werden kann:
+wird ein Webserver gestartet, der mit der angegebenen Adresse aufgerufen werden kann:
 
 ```
 smolcoder v0.11.0 · web
 
-  smolcoder web UI:  http://127.0.0.1:7433/?k=ApJnxWvuDh_j
+  smolcoder web UI:  http://127.0.0.1:7433/?k=0123456789AB
+
   workspace C:\Test\AI · ctrl+c stops the server
 ```
 
-In Windows kann die Adresse mit der Maus, durch anklicken mit gedrückter Strg-Taste, im voreingestellten Browser geöffnet werden.
+- In Windows kann die Adresse mit der Maus, durch anklicken mit gedrückter ``Strg``-Taste, im voreingestellten Browser geöffnet werden.
+- Mit ``Strg + C`` wird der Server wieder beendet.
 
 > Wer lieber ein Terminal bevorzugt, braucht nur ``smol`` einzugeben.
 
