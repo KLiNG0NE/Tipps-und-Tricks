@@ -88,6 +88,7 @@ Prüfen, dass sie wirklich im Ordner liegt, aus dem heraus OpenCode gestartet wi
 ### Syntax
 
 ```shell
+opencode --help
 DESCRIPTION
   OpenCode command line interface
 
@@ -103,7 +104,7 @@ FLAGS
   --auto                  Auto-approve permissions that are not explicitly denied
   --continue, -c          Continue the last session
   --session, -s string    Session ID to continue, or to create if it does not exist
-  --prompt string         Prompt to use
+  --prompt, -p string     Prompt to use
 
 GLOBAL FLAGS
   --help, -h                                                          Show help information
@@ -129,6 +130,7 @@ SUBCOMMANDS
   session            Manage sessions
   service            Manage the background server
   reload             Reload configuration
+  machine            Manage remote machines
   pair               Print one-time links to connect a browser or app
   serve              Start the v2 API and web server
 ```
