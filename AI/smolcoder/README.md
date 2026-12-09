@@ -1,6 +1,27 @@
 
 # smolcoder
 
+## smolcoder starten
+
+Mit der Anweisung
+
+```
+smol --web
+```
+
+wird ein Webserver gestertet,  der mit der angegebenen Adresse aufgerufen werden kann:
+
+```
+smolcoder v0.11.0 · web
+
+  smolcoder web UI:  http://127.0.0.1:7433/?k=ApJnxWvuDh_j
+  workspace C:\Test\AI · ctrl+c stops the server
+```
+
+> Wer lieber ein Terminal bevorzugt, braucht nur ``smol`` einzugeben.
+
+Der aktuelle Ordner wird als **Workspace** (Arbeitsbereich) genutzt. In diesem Ordner hat *smolcoder* Zugriff auf Dateien und kann diese auch verändern und löschen.
+
 ## smol --help
 ```
 smol --help
