@@ -1,6 +1,9 @@
-# Tipps und Tricks&nbsp;– AI&nbsp;– Chatbots  
+# Tipps und Tricks&nbsp;/ AI&nbsp;/ Chatbots
+
 Tipps und Tricks für Computer und Internet.
+
 ---
+
 ## Chatbots
 Ein Chatbot, auch Chatterbot oder kurz Bot, ist ein textbasiertes Dialogsystem, das Chatten mit einem technischen System erlaubt.
 
