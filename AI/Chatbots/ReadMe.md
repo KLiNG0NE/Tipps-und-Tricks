@@ -13,7 +13,7 @@ Es gibt auch Chatbots, die gar nicht erst versuchen, wie ein menschlicher Chatte
 
 Heute wird meistens durch digitale Assistenten wie Google Assistant und Amazon Alexa, über Messenger-Apps wie Facebook Messenger oder WhatsApp oder aber über Organisationstools und Webseiten auf Chatbots zugegriffen.
 
-Quelle: Seite „Chatbot“. In: Wikipedia – Die freie Enzyklopädie.
+*Quelle:* Seite „Chatbot“. In: Wikipedia – Die freie Enzyklopädie.
 
 ---
 
