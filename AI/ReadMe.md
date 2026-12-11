@@ -45,21 +45,6 @@ Läuft die KI auf dem Laptop, entleert sich der Akku sehr schnell, und das Gerä
 
 ---
 
-## Tipps für die Nutzung eines Chatbots
-
-Die richtige Anfrage (Prompt) an den Chatbot ist die Voraussetzung für eine präzise Antwort.
-
-### Wie verhindere ich, dass mir der Chatbot stets Recht gibt?
-
-Füge folgenden Satz als erstes  **v o r**  der eigentlichen Frage ein:
-
-```
-Widersprich mir, wenn ich falsch liege, und bleib bei deiner Antwort, wenn ich kein neues Argument bringe.
-
-```
-
----
-
 ## Freeware (lokale KI)
 
 Mit diesen Programmen ist es besonders einfach, den Einstig in die Welt der AI zu finden.
