@@ -52,6 +52,20 @@ opencode service stop
 
 ### Konfiguration
 
+Die sys­tem­weite Konfigurations-Datei befindet sich in folgendem Ordner:
+
+```
+C:\ProgramData\opencode\opencode.json
+```
+
+OpenCode kann auch kommentierte JSON-Dateien lesen: ``opencode.jasonc``
+
+Die benutzerspezifische Konfiguration liegt unter:
+
+```
+%USERPROFILE%\.config\opencode\opencode.json
+```
+
 ---
 
 ### AGENTS.md
