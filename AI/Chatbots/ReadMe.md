@@ -28,6 +28,8 @@ Heute wird meistens durch digitale Assistenten wie Google Assistant und Amazon A
 
 Die richtige Anfrage (Prompt) an den Chatbot ist die Voraussetzung für eine präzise Antwort.
 
+---
+
 ### Wie verhindere ich, dass mir der Chatbot stets Recht gibt?
 
 Füge folgenden Satz als erstes  **v o r**  der eigentlichen Frage ein:
@@ -41,6 +43,8 @@ Da viele KI-Modelle besser mit der engl. Sprache zurecht kommen, hier nochmals d
 ```
 Correct me if I'm wrong, and stick to your answer if I don't present a new argument.
 ```
+
+---
 
 ### Zeitbegrenzung für Aufgaben
 
