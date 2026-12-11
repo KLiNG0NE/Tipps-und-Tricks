@@ -4,7 +4,13 @@ Tipps und Tricks für Computer und Internet.
 
 ---
 
-## Chatbots
+1. [Was ist ein Chatbot?](#was-ist-ein-chatbot)
+2. [Tipps für die Nutzung eines Chatbots](#tipps-für-die-nutzung-eines-chatbots)
+
+---
+
+## Was ist ein Chatbot?
+
 Ein Chatbot, auch Chatterbot oder kurz Bot, ist ein textbasiertes Dialogsystem, das Chatten mit einem technischen System erlaubt.
 
 Er hat je einen Bereich zur Textein- und -ausgabe, über die sich in natürlicher Sprache mit dem System kommunizieren lässt. Chatbots können, müssen aber nicht in Verbindung mit einem Avatar benutzt werden. Technisch sind Chatbots näher mit einer Volltextsuchmaschine verwandt als mit künstlicher oder gar natürlicher Intelligenz. Mit der steigenden Computerleistung können Chatbot-Systeme allerdings immer schneller auf immer umfangreichere Datenbestände zugreifen und daher auch intelligente Dialoge für den Nutzer bieten, wie zum Beispiel das bei OpenAI entwickelte ChatGPT oder das von Google LLC vorgestellte Language Model for Dialogue Applications (LaMDA). Solche Systeme werden auch als virtuelle persönliche Assistenten bezeichnet.
@@ -17,3 +23,15 @@ Heute wird meistens durch digitale Assistenten wie Google Assistant und Amazon A
 
 ---
 
+## Tipps für die Nutzung eines Chatbots
+
+Die richtige Anfrage (Prompt) an den Chatbot ist die Voraussetzung für eine präzise Antwort.
+
+### Wie verhindere ich, dass mir der Chatbot stets Recht gibt?
+
+Füge folgenden Satz als erstes  **v o r**  der eigentlichen Frage ein:
+
+```
+Widersprich mir, wenn ich falsch liege, und bleib bei deiner Antwort, wenn ich kein neues Argument bringe.
+
+```
