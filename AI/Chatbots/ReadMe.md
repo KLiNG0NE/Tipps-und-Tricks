@@ -6,6 +6,7 @@ Tipps und Tricks für Computer und Internet.
 
 1. [Was ist ein Chatbot?](#was-ist-ein-chatbot)
 2. [Tipps für die Nutzung eines Chatbots](#tipps-für-die-nutzung-eines-chatbots)
+3. [Zeitbegrenzung für Aufgaben](#zeitbegrenzung-für-aufgaben)
 
 ---
 
@@ -33,5 +34,26 @@ Füge folgenden Satz als erstes  **v o r**  der eigentlichen Frage ein:
 
 ```
 Widersprich mir, wenn ich falsch liege, und bleib bei deiner Antwort, wenn ich kein neues Argument bringe.
+```
+
+Da viele KI-Modelle besser mit der engl. Sprache zurecht kommen, hier nochmals der gleiche Satz in engl. Sprache:
 
 ```
+Correct me if I'm wrong, and stick to your answer if I don't present a new argument.
+```
+
+### Zeitbegrenzung für Aufgaben
+
+Viele Chatbots neigen dazu, viel Zeit für die Bearbeitung einer Aufgabe zu nutzen. Durch einen speziellen Prompt kannst du diese Zeit einschränken:
+
+```
+Arbeite <Minuteb> daran, <Aufgabe>.
+```
+
+Beispiel:
+
+```
+Arbeite drei Minuten daran, eine Website mit einem bunten Hintergrund zu erstellen, bei dem die Farben bei Mausbewegung verlaufen.
+```
+
+---
