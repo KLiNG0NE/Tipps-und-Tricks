@@ -32,6 +32,21 @@ Einmaligen Link anzeigen, um eine Verbindung über einen Browser oder eine App h
 opencode pair
 ```
 
+```
+opencode pair
+
+  Open a link to connect. Links work once and expire in 5 minutes.
+
+  http://127.0.0.1:28894/auth/connect/0123456789ABCDEF012345
+
+
+  Over SSH? Forward the port, then open the link on your machine:
+  ssh -L 28894:127.0.0.1:28894 <host>
+  If port 28894 is busy locally, forward another port and use it in the link.
+
+  To connect from other devices, run `opencode service set hostname 0.0.0.0`.
+```
+
 ---
 
 ### Status des Servers anzeigen
