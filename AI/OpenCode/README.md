@@ -47,6 +47,8 @@ opencode pair
   To connect from other devices, run `opencode service set hostname 0.0.0.0`.
 ```
 
+> In Windows kann der Link mit gedrückter ``Strg``-Taste angeklickt werden, dann wird der Link im voreingestellten Browser geöffnet.
+
 ---
 
 ### Status des Servers anzeigen
