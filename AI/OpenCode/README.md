@@ -56,7 +56,7 @@ opencode pair
 ### Status des Servers anzeigen
 
 ```
-opencode service stat
+opencode service status
 ```
 
 ---
