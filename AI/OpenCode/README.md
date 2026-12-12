@@ -32,6 +32,8 @@ Einmaligen Link anzeigen, um eine Verbindung über einen Browser oder eine App h
 opencode pair
 ```
 
+Antwort des Servers mit Link zum Aufruf des WebUI:
+
 ```
 opencode pair
 
