@@ -1,12 +1,18 @@
 
 # Strata
 
-<img width="128" height="128" alt="strata" src="https://github.com/user-attachments/assets/827479be-0549-42de-ac07-0c3be4eaeb52" />
+![Logo](strata.png)
 
-- Website: [github.com/Niko1221](https://github.com/Niko1221/Strata/)
+| Strata |     |
+|--------|:---:|
+| Website | [github.com/Niko1221](https://github.com/Niko1221/Strata/) |
+| Typ | Inferenz/Engine |
+| OS | Win, Mac, Lin |
+| Open Source | ✅ |
+| Lizenz | MIT License |
 
 ---
 
-![](screenshot.png)
+![Screenshot](screenshot.png)
 
 *Screenshot*
