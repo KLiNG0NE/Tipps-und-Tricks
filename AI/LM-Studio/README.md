@@ -5,9 +5,9 @@
 
 | LM Studio |     |
 |-----------|:---:|
-| Website   | https://lmstudio.ai/ |
-| Download  | https://lmstudio.ai/download |
-| GitHub    |   |
+| Website   | [lmstudio.ai](https://lmstudio.ai/) |
+| Download  | [lmstudio.ai/download](https://lmstudio.ai/download) |
+| GitHub    | [github.com/lmstudio-ai](https://github.com/lmstudio-ai) |
 
 ## Screenshot
 
