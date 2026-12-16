@@ -10,6 +10,7 @@ LM Studio ist ein Programm, mit dem du große Sprachmodelle auf deinem eigenen C
 | Website   | [lmstudio.ai](https://lmstudio.ai/) |
 | Download  | [lmstudio.ai/download](https://lmstudio.ai/download) |
 | GitHub    | [github.com/lmstudio-ai](https://github.com/lmstudio-ai) |
+| OS        | Win, Mac, Lin |
 | Freeware  | ✅ |
 | Kommerzielle Nutzung | ✅ |
 | Open Source | ❌ |
