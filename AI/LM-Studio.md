@@ -1,5 +1,5 @@
 
-ä LM Studio
+# LM Studio
 
 ![Logo](lm-studio.png)
 
