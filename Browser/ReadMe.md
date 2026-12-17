@@ -131,7 +131,7 @@ Falls der Browser manuell eingerichtet wird, sind unter *DoH-Resolver* in der fo
 | [SaveDNS](https://docs.safedns.com/books/hidden/page/dns-over-https-setup-doh-url) | [doh.safedns.com](https://doh.safedns.com)                                   |
 | [HaGeZi DNS](https://github.com/hagezi/dns-servers) | https://root.hagezi.org/dns-query |
 
-*Quelle:* [dnsprivacy.org](https://dnsprivacy.org/public_resolvers/)
+*Quelle:* [dnsprivacy.org](https://dnsprivacy.org/public_resolvers/), [github.com/hagezi](https://github.com/hagezi/dns-servers)
 
 ### Firefox (u. -Verwandte)
 
