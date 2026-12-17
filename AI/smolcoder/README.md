@@ -19,6 +19,8 @@ Ist **Ollama** oder **LM Studio** installiert? Dann genügen zwei Befehle für e
 
 ---
 
+## Übersicht
+
 - [smolcoder web UI starten](#smolcoder-web-ui-starten)
 - [smol --help](#smol---help)
 
