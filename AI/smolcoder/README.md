@@ -23,6 +23,7 @@ Ist **Ollama** oder **LM Studio** installiert? Dann genügen zwei Befehle für e
 
 - [smolcoder web UI starten](#smolcoder-web-ui-starten)
 - [smol --help](#smol---help)
+- [Screenshot](#screenshot)
 
 ---
 
@@ -123,8 +124,8 @@ Custom commands: /commands new saves a prompt template you then run as /name
 
 ---
 
-Weitere Infos:
+## Screenshot
 
-https://smolcoder.dev/
+![Screenshot](screenshot.png)
 
 ---
