@@ -1,6 +1,8 @@
 
 # smolcoder
 
+![Logo](smol.png)
+
 Ein kleines Programmier-Tool für die Modelle, die bereits auf dem eigenen Rechner laufen.
 
 Ist **Ollama** oder **LM Studio** installiert? Dann genügen zwei Befehle für einem KI-Co-Programmierer, der den Code liest, Dateien bearbeitet, Tests ausführt und den Entwicklungsserver startet. *Kein API-Schlüssel. Keine Konfigurationsdatei. Keine Cloud.*
