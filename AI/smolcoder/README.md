@@ -48,6 +48,7 @@ smolcoder v0.11.0 · web
 - In Windows kann die Adresse mit der Maus, durch anklicken mit gedrückter ``Strg``-Taste, im voreingestellten Browser geöffnet werden.
 - Mit ``Strg + C`` wird der Server wieder beendet.
 
+> [!Note]
 > Wer lieber ein Terminal bevorzugt, braucht nur ``smol`` einzugeben.
 
 Der aktuelle Ordner wird als **Workspace** (Arbeitsbereich) genutzt. In diesem Ordner hat *smolcoder* Zugriff auf Dateien und kann diese auch verändern und löschen.
