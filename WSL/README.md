@@ -3,6 +3,8 @@
 
 Ermöglicht es Linux-Programme in Windows zu starrten.
 
+![Logo](wsl.png)
+
 ## Voraussetzungen
 
 - Debian
