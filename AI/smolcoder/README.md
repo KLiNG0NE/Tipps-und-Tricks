@@ -126,6 +126,8 @@ Custom commands: /commands new saves a prompt template you then run as /name
 
 ## Screenshot
 
+### Web-UI
+
 ![Screenshot](screenshot.png)
 
 ---
