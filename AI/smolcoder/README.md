@@ -3,6 +3,10 @@
 
 ![Logo](smol.png)
 
+Ein kleines Programmier-Tool für die Modelle, die bereits auf dem eigenen Rechner laufen.
+
+Ist **Ollama** oder **LM Studio** installiert? Dann genügen zwei Befehle für einem KI-Co-Programmierer, der den Code liest, Dateien bearbeitet, Tests ausführt und den Entwicklungsserver startet. *Kein API-Schlüssel. Keine Konfigurationsdatei. Keine Cloud.*
+
 | smolcoder | Leon van Zyl |
 |-----------|:---:|
 | Website   | [smolcoder.dev](https://smolcoder.dev/) |
@@ -13,9 +17,12 @@
 | Open Source | ✅ |
 | Lizenz    | [MIT license](https://github.com/leonvanzyl/smolcoder/blob/main/LICENSE) |
 
-Ein kleines Programmier-Tool für die Modelle, die bereits auf dem eigenen Rechner laufen.
+---
 
-Ist **Ollama** oder **LM Studio** installiert? Dann genügen zwei Befehle für einem KI-Co-Programmierer, der den Code liest, Dateien bearbeitet, Tests ausführt und den Entwicklungsserver startet. *Kein API-Schlüssel. Keine Konfigurationsdatei. Keine Cloud.*
+- [smolcoder web UI starten](#smolcoder-web-ui-starten)
+- [smol --help](#smol---help)
+
+---
 
 ## smolcoder web UI starten
 
