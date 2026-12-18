@@ -22,7 +22,7 @@ Glossar mit Begriffen und Abkürzungen rund um das Thema Künstliche Intelligenz
   Binäres Dateiformat, das sowohl Tensoren als auch Metadaten in einer einzigen Datei speichert und für das schnelle Speichern und Laden von Modelldaten konzipiert ist.
 ---
 - **Inferenz** – (von lateinisch: *inferre* „hineintragen“; „folgern“, „schließen“)  
-  KI-Inferenz bedeutet, dass ein trainiertes Modell die aus seinen Trainingsdaten gelernten Muster anwendet, um die korrekte Ausgabe für eine gegebene Eingabe abzuleiten.
+  KI-Inferenz bedeutet, dass ein trainiertes Modell die aus seinen Trainingsdaten gelernten Muster anwendet, um eine Vorhersage oder Antwort zu erzeugen.
 ---
 - **HBM** – High Bandwidth Memory (zu deutsch: Speicher mit hoher Bandbreite)  
   Derzeit hauptsächlich Speicher für Hochleistungsrechner in Rechenzentren.
