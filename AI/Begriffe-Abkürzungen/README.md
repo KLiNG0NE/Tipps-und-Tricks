@@ -24,6 +24,9 @@ Glossar mit Begriffen und Abkürzungen rund um das Thema Künstliche Intelligenz
 - **Inferenz** – (von lateinisch: *inferre* „hineintragen“; „folgern“, „schließen“)  
   KI-Inferenz bedeutet, dass ein trainiertes Modell die aus seinen Trainingsdaten gelernten Muster anwendet, um die korrekte Ausgabe für eine gegebene Eingabe abzuleiten.
 ---
+- **HBM** – High Bandwidth Memory (zu deutsch: Speicher mit hoher Bandbreite)  
+  Derzeit hauptsächlich Speicher für Hochleistungsrechner in Rechenzentren.
+---
 - **LLM** – Large Language Model (engl.)  
   Großes Sprachmodell; die Software-Umsetzung eines mathematischen Sprachmodells, dessen Hauptstärke im Erstellen von Texten liegt
 - **LoRA** – Low-Rank Adaptation (engl.)  
