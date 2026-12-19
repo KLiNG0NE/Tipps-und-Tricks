@@ -21,6 +21,7 @@ Es existiert zusätzlich eine Desktop-App (Beta) für Windows, macOS und Linux.
 - [Konfiguration](#konfiguration)
 - [AGENTS.md](#agentsmd)
 - [Syntax](#syntax)
+- [Screenshot](#screenshot)
 
 ---
 
