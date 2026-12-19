@@ -173,6 +173,10 @@ SUBCOMMANDS
   serve              Start the v2 API and web server
 ```
 
+### Screenshot
+
+![Screenshot](#screenshot.png)
+
 ---
 
 
