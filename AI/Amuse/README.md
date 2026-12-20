@@ -9,7 +9,7 @@ Erstellen und bearbeiten Sie Bilder, Videos, Musik, Sprache und Text mit den neu
 |----------------------|:------------------------------------------------------------:|
 | Website              | [www.amuse-ai.com](https://www.amuse-ai.com/)                |
 | GitHub               | [github.com/saddam213](https://github.com/saddam213/AmuseAI) |
-| OS                   | Win                                                          |
+| OS                   | ab Windows 10                                                |
 | Freeware             | ✅ |
 | Kommerzielle Nutzung | ✅ |
 | Open Source          | ✅ |
