@@ -1,7 +1,10 @@
 # Tipps und Tricks&nbsp;– Linux Mint
+
 <small>TIPPS UND TRICKS FÜR COMPUTER UND INTERNET</small>
 
 ## Linux Mint
+
+![Logo](linux-mint.png)
 
 Linux Mint ist ein kostenloses Betriebssystem, dass auf Ubuntu aufbaut. Es ist dafür bekannt, einsteigerfreundlich in der Bedienung zu sein. Umsteiger von Windows sollen sich leicht zu­recht­fin­den. Die Standard-Version existiert mit drei verschiedenen Desktops: Cinnamon, MATE und Xfce. Desweiteren existiert eine Version, die auf Debian basiert (LMDE).
 
