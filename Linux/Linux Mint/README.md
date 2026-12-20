@@ -6,7 +6,7 @@
 
 ![Logo](linux-mint.png)
 
-Linux Mint ist ein kostenloses Betriebssystem, dass auf Ubuntu aufbaut. Es ist dafür bekannt, einsteigerfreundlich in der Bedienung zu sein. Umsteiger von Windows sollen sich leicht zu­recht­fin­den. Die Standard-Version existiert mit drei verschiedenen Desktops: Cinnamon, MATE und Xfce. Des weiteren existiert eine Version, die auf Debian basiert: LMDE (≙ Linux Mint Debian Edition).
+Linux Mint ist ein kostenloses Betriebssystem, dass auf *Ubuntu* aufbaut. Es ist dafür bekannt, einsteigerfreundlich in der Bedienung zu sein. Umsteiger von Windows sollen sich leicht zu­recht­fin­den. Die Standard-Version existiert mit drei verschiedenen Desktops: Cinnamon, MATE und Xfce. Des weiteren existiert eine Version, die auf *Debian* basiert: LMDE (≙ Linux Mint Debian Edition).
 
 - Website: [linuxmint.com](https://linuxmint.com/)
 - Deutsche Usergroup: [www.linuxmintusers.de](https://www.linuxmintusers.de/)
