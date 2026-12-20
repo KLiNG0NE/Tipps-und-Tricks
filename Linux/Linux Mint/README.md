@@ -13,6 +13,7 @@ Linux Mint ist ein kostenloses Betriebssystem, dass auf *Ubuntu* aufbaut. Es ist
 | Website    | [linuxmint.com](https://linuxmint.com/) |
 | Deutsche Usergroup | [www.linuxmintusers.de](https://www.linuxmintusers.de/) |
 | Deutsches Ubuntu-Wiki | [wiki.ubuntuusers.de](https://wiki.ubuntuusers.de/Startseite/) |
+| Lizenz     | hauptsächlich [GPL](https://www.gnu.org/licenses/gpl-3.0.de.html) und andere freie Lizenzen |
 
 ### Mindestanforderungen
 
