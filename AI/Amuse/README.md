@@ -3,7 +3,7 @@
 
 ![Logo](amuse.png)
 
-Erstellen und bearbeiten Sie Bilder, Videos, Musik, Sprache und Text mit den neuesten offenen Modellen – alles lokal auf Ihrer eigenen GPU. Kostenlos, Open Source und von Grund auf auf Datenschutz ausgelegt.
+Erstelle und bearbeite *Bilder, Videos, Musik, Sprache* und *Text* mit den neuesten offenen Modellen – alles lokal auf der eigenen GPU. Kostenlos, Open Source und von Grund auf auf Datenschutz ausgelegt.
 
 | Amuse                |                                                              |
 |----------------------|:------------------------------------------------------------:|
