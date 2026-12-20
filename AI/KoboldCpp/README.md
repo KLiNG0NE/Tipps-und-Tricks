@@ -3,12 +3,18 @@
 
 <img src="img/Logo-KoboldCpp-bl-ge.png" alt="Logo" width="128"/>
 
-|||
+| KoboldCpp    ||
 |--------------|-------------------------------------------------------------------------------------|
 | Website      | [koboldcpp.net](https://koboldcpp.net/ "https://koboldcpp.net")                     |
 | GitHub       | [github.com/lostruins](https://github.com/lostruins/koboldcpp "https://github.com") |
 | Hugging Face | [huggingface.co](https://huggingface.co/koboldcpp)                                  |
-|||
+| OS                       | Win, Mac, Linux                                                |
+| Freeware                 | ✅ |
+| Kommerzielle Nutzung[^1] | ✅ |
+| Open Source              | ✅ |
+| Lizenz                   | [AGPL 3.0](https://github.com/LostRuins/koboldcpp/blob/concedo/LICENSE.md) |
+
+[^1]: Prüfe außerdem die konkreten Projektdateien: Ein Projekt kann neben dem Code weitere Komponenten mit eigenen Lizenzbedingungen enthalten. Das sind allgemeine Informationen, keine Rechtsberatung; ich bin kein Anwalt.
 
 ## Übersicht ##
 
