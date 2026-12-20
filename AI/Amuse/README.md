@@ -3,6 +3,15 @@
 
 ![Logo](amuse.png)
 
+Erstellen und bearbeiten Sie Bilder, Videos, Musik, Sprache und Text mit den neuesten offenen Modellen – alles lokal auf Ihrer eigenen GPU. Kostenlos, Open Source und von Grund auf auf Datenschutz ausgelegt.
+
+| Amuse   |                                                              |
+|---------|:------------------------------------------------------------:|
+| Website | [www.amuse-ai.com](https://www.amuse-ai.com/)                |
+| GitHub  | [github.com/saddam213](https://github.com/saddam213/AmuseAI) |
+
+## Übersicht
+
 - [Screenshot](#screenshot)
 
 ## Screenshot
