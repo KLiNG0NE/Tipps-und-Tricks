@@ -89,16 +89,57 @@ Before taking any of the following actions, obtain the user’s **explicit appro
 - Report a failure (e.g., a denied sandbox action or missing command) to the user in **one sentence**, stating what went wrong and what will be tried next.
 - After an action is denied, **do not** automatically try another method—ask for permission first.
 
-## User Information
-Alias:
-Location:
-Time Zone:
+## Optional Information
+
+<table>
+  <thead>
+    <tr>
+      <th colspan="2">User Information</th>
+    </tr>
+  <thead>
+  <tbody>
+    <tr>
+      <td>Alias</td><td></td>
+    </tr>
+    <tr>
+      <td>Location</td><td></td>
+    </tr>
+    <tr>
+      <td>Time Zone</td><td></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Hardware
-CPU:
-RAM:
-GPU:
-VRAM:
+
+<table>
+  <thead>
+    <tr>
+      <th colspan="2">User Information</th>
+    </tr>
+  <thead>
+  <tbody>
+    <tr>
+      <td>CPU</td><td>AMD Ryzen 5 5600</td>
+    </tr>
+    <tr>
+      <td>BOARD</td><td>	B550</td>
+    </tr>
+    <tr>
+    <tr>
+      <td>RAM</td><td>32 GB (2 × 16 GB) DDR4-3600</td>
+    </tr>
+    <tr>
+      <td>GPU</td><td>Radeon RX 6600 XT</td>
+    </tr>
+    <tr>
+      <td>VRAM</td><td>8 GB</td>
+    </tr>
+    <tr>
+      <td>SSD</td><td>1 TB NVMe</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Inference Program
 
