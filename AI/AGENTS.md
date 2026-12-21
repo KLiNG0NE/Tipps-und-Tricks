@@ -115,7 +115,7 @@ Before taking any of the following actions, obtain the user’s **explicit appro
 <table>
   <thead>
     <tr>
-      <th colspan="2">User Information</th>
+      <th colspan="2">Hardware Specifications</th>
     </tr>
   <thead>
   <tbody>
@@ -123,7 +123,7 @@ Before taking any of the following actions, obtain the user’s **explicit appro
       <td>CPU</td><td>AMD Ryzen 5 5600</td>
     </tr>
     <tr>
-      <td>BOARD</td><td>	B550</td>
+      <td>BOARD</td><td>B550</td>
     </tr>
     <tr>
     <tr>
