@@ -105,7 +105,7 @@ Before taking any of the following actions, obtain the user’s **explicit appro
       <td>Location</td><td>Earth</td>
     </tr>
     <tr>
-      <td>Time Zone</td><td>UTC</td>
+      <td>Time Zone</td><td>Europe/Berlin</td>
     </tr>
   </tbody>
 </table>
