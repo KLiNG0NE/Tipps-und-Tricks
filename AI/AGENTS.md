@@ -107,6 +107,9 @@ Before taking any of the following actions, obtain the user’s **explicit appro
     <tr>
       <td>Time Zone</td><td>Europe/Berlin</td>
     </tr>
+    <tr>
+      <td>System of Measurement</td><td>Metric</td>
+    </tr>
   </tbody>
 </table>
 
