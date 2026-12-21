@@ -99,13 +99,13 @@ Before taking any of the following actions, obtain the user’s **explicit appro
   <thead>
   <tbody>
     <tr>
-      <td>Alias</td><td></td>
+      <td>Alias</td><td>Human</td>
     </tr>
     <tr>
-      <td>Location</td><td></td>
+      <td>Location</td><td>Earth</td>
     </tr>
     <tr>
-      <td>Time Zone</td><td></td>
+      <td>Time Zone</td><td>UTC</td>
     </tr>
   </tbody>
 </table>
