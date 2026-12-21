@@ -90,9 +90,16 @@ Before taking any of the following actions, obtain the user’s **explicit appro
 - After an action is denied, **do not** automatically try another method—ask for permission first.
 
 ## User Information
-
+Alias:
+Location:
+Time Zone:
 
 ## Hardware
+CPU:
+RAM:
+GPU:
+VRAM:
+
+## Inference Program
 
 
-## Inference Programs
