@@ -35,6 +35,8 @@ Um **smolcoder** nutzen zu können moss **Node.js** passend zum Betriebssystem i
 
 - **Node.js:** https://nodejs.org/en/download (engl.)
 
+Mit der Eingabe von ``node --version`` in Eingabeaufforderung bzw. Terminal kann geprüft werden, ob *Node.js* installiert ist. Bei korrekter Installation sollte die Versionsnummer angezeigt werden.
+
 ## Installation
 
 Mit **npm** (ehemals Node Package Manager) kann **smolcoder** installiert werden:
