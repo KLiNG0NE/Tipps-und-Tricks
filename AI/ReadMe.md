@@ -1,7 +1,20 @@
-# Tipps und Tricks&nbsp;– AI  
+# Tipps und Tricks&nbsp;/ AI  
 Tipps und Tricks für Computer und Internet.
 
 ---
+
+![Logo](ai.png)
+
+## Übersicht
+
+- [Was ist AI?](#was-ist-ai)
+- [Vor- und Nachteile lokaler KI](#vor--und-nachteile-lokaler-ki)
+- [Freeware (lokale KI)](#freeware-lokale-ki)
+- [Agents/Harness](#agentsharness)
+- [Models](#models)
+- [Online-Chatbots](#online-chatbots)
+
+## Was ist AI?
 
 Künstliche Intelligenz (KI), auch artifizielle Intelligenz (AI), englisch artificial intelligence, ist ein Teilgebiet der Informatik, das sich mit der Automatisierung intelligenten Verhaltens und dem maschinellen Lernen befasst. Der Begriff ist schwierig zu definieren, da es bereits an einer genauen Definition von Intelligenz mangelt.
 
@@ -74,7 +87,7 @@ Mit diesen Programmen ist es besonders einfach, den Einstig in die Welt der AI z
 
 ---
 
-## Agents/Harness ##
+## Agents/Harness
 
 - [DeepSeek Harness](https://deepseek.com/harness/en/ "https://deepseek.com")
 - [OpenCode](https://opencode.ai/de "https://opencode.ai")
