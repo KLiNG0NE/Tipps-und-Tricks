@@ -117,7 +117,7 @@ Europäische/deutsche Open-Weight-Modelle
 [Bienenelfe 1.1 GGUF]: https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1-GGUF "https://huggingface.co"
 [Bienenelfe 1]: https://huggingface.co/Aleph-Alpha/Bienenelfe-1 "https://huggingface.co"
 [Kolibri-1]: https://huggingface.co/Aleph-Alpha/Kolibri-1 "https://huggingface.co"
-[Teuken-7B]: https://huggingface.co/openGPT-X
+[Teuken-7B]: https://huggingface.co/openGPT-X "https://huggingface.co"
 
 ### Model-Info
 
