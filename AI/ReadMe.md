@@ -89,12 +89,12 @@ Mit diesen Programmen ist es besonders einfach, den Einstig in die Welt der AI z
 
 ## Agents/Harness
 
-- [DeepSeek Harness](https://deepseek.com/harness/en/ "https://deepseek.com")
+- [DeepSeek Harness](https://deepseek.com/harness/en/ "https://deepseek.com") (engl.)
 - [OpenCode](https://opencode.ai/de "https://opencode.ai")
-- [Cline](https://cline.bot/ "https://cline.bot")
-- [smolcoder](https://smolcoder.dev/ "https://smolcoder.dev")
-- [Pi Coding Agent](https://pi.dev/ "https://pi.dev")
-- [OpenClaw](https://openclaw.ai/ "https://openclaw.ai")
+- [Cline](https://cline.bot/ "https://cline.bot") (engl.)
+- [smolcoder](https://smolcoder.dev/ "https://smolcoder.dev") (engl.)
+- [Pi Coding Agent](https://pi.dev/ "https://pi.dev") (engl.)
+- [OpenClaw](https://openclaw.ai/ "https://openclaw.ai") (engl.)
 - [Hermes Agent](https://hermes-agent.nousresearch.com/ "https://hermes-agent.nousresearch.com") (engl.)
 
 ---
