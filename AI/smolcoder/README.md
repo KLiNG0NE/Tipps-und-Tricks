@@ -37,6 +37,8 @@ Um **smolcoder** nutzen zu können moss **Node.js** passend zum Betriebssystem i
 
 ## Installation
 
+Mit **npm** (ehemals Node Package Manager) kann **smolcoder** installiert werden:
+
 ```
 npm install -g smolcoder
 ```
