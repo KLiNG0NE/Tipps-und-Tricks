@@ -9,6 +9,7 @@ Open Source. Kostenlos. 100 % lokal.
 | Unsloth                  | Daniel Han, Michael Han                                      |
 |--------------------------|:------------------------------------------------------------:|
 | Website                  | [unsloth.ai](https://unsloth.ai/)                            |
+| Download                 | [unsloth.ai/download](https://unsloth.ai/download/)          |
 | GitHub                   | [github.com/unslothai](https://github.com/unslothai/unsloth) |
 | OS                       | Win, Mac, Lin                                                |
 | Freeware                 | ✅ |
