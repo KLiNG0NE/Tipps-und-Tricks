@@ -46,6 +46,8 @@ Mit **npm** (ehemals Node Package Manager) kann *smolcoder* installiert werden:
 npm install -g smolcoder
 ```
 
+Mit dem optionalen Schalter `-g` (kurz für `--global`) wird das Programm global und nicht nur im aktuellen Projekt installiert.
+
 ## smolcoder web UI starten
 
 Mit der Anweisung
