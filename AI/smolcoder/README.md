@@ -38,6 +38,13 @@ Um **smolcoder** nutzen zu können, muss **Node.js** passend zum Betriebssystem 
 > [!Tip]
 > Mit der Eingabe von ``node --version`` in Eingabeaufforderung bzw. Terminal kann geprüft werden, ob *Node.js* installiert ist. Nach erfolgter Installation sollte die Versionsnummer angezeigt werden.
 
+**Ausgabe der Versionsnummer in Windows:**
+
+```cmd
+C:\Users\Benutzername>node --version
+v26.15.1
+```
+
 ## Installation
 
 Mit **npm** (ehemals Node Package Manager) kann *smolcoder* installiert werden:
@@ -66,10 +73,11 @@ smolcoder v0.11.0 · web
   workspace C:\Test\AI · ctrl+c stops the server
 ```
 
-- In Windows kann die Adresse mit der Maus, durch anklicken mit gedrückter ``Strg``-Taste, im voreingestellten Browser geöffnet werden.
-- Mit ``Strg + C`` wird der Server wieder beendet.
+> [!Tip]
+> In Windows kann die Adresse mit der Maus, durch anklicken mit gedrückter ``Strg``-Taste, im voreingestellten Browser geöffnet werden.
 
 > [!Note]
+> Mit ``Strg + C`` wird der Server wieder beendet.  
 > Wer lieber ein Terminal bevorzugt, braucht nur ``smol`` einzugeben.
 
 Der aktuelle Ordner wird als **Workspace** (Arbeitsbereich) genutzt. In diesem Ordner hat *smolcoder* Zugriff auf Dateien und kann diese auch verändern und löschen.
