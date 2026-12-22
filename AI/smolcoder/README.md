@@ -39,7 +39,7 @@ Mit der Eingabe von ``node --version`` in Eingabeaufforderung bzw. Terminal kann
 
 ## Installation
 
-Mit **npm** (ehemals Node Package Manager) kann **smolcoder** installiert werden:
+Mit **npm** (ehemals Node Package Manager) kann *smolcoder* installiert werden:
 
 ```
 npm install -g smolcoder
