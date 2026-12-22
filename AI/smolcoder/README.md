@@ -41,7 +41,7 @@ Mit der Eingabe von ``node --version`` in Eingabeaufforderung bzw. Terminal kann
 
 Mit **npm** (ehemals Node Package Manager) kann *smolcoder* installiert werden:
 
-```
+```bash
 npm install -g smolcoder
 ```
 
@@ -49,13 +49,13 @@ npm install -g smolcoder
 
 Mit der Anweisung
 
-```
+```bash
 smol --web
 ```
 
 wird ein Webserver gestartet, der mit der angegebenen Adresse aufgerufen werden kann:
 
-```
+```bash
 smolcoder v0.11.0 · web
 
   smolcoder web UI:  http://127.0.0.1:7433/?k=0123456789AB
@@ -72,7 +72,8 @@ smolcoder v0.11.0 · web
 Der aktuelle Ordner wird als **Workspace** (Arbeitsbereich) genutzt. In diesem Ordner hat *smolcoder* Zugriff auf Dateien und kann diese auch verändern und löschen.
 
 ## smol --help
-```
+
+```bash
 smol --help
 
 smolcoder v0.11.0 — a smol, zero-config coding agent for local models.
