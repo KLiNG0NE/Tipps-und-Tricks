@@ -31,11 +31,12 @@ Ist **Ollama** oder **LM Studio** installiert? Dann genügen zwei Befehle für e
 
 ## Voraussetzungen
 
-Um **smolcoder** nutzen zu können moss **Node.js** passend zum Betriebssystem installiert sein.
+Um **smolcoder** nutzen zu können, muss **Node.js** passend zum Betriebssystem installiert sein.
 
 - **Node.js:** https://nodejs.org/en/download (engl.)
 
-Mit der Eingabe von ``node --version`` in Eingabeaufforderung bzw. Terminal kann geprüft werden, ob *Node.js* installiert ist. Bei korrekter Installation sollte die Versionsnummer angezeigt werden.
+> [!Tip]
+> Mit der Eingabe von ``node --version`` in Eingabeaufforderung bzw. Terminal kann geprüft werden, ob *Node.js* installiert ist. Nach erfolgter Installation sollte die Versionsnummer angezeigt werden.
 
 ## Installation
 
