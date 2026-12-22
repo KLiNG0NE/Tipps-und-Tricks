@@ -108,8 +108,8 @@ Europäische/deutsche Open-Weight-Modelle
 | Bienenelfe 1.1 GGUF  | [aleph-alpha.com][aleph-alpha.com]               | [Bienenelfe 1.1 GGUF][Bienenelfe 1.1 GGUF] | GGUF-Version von *Bienenelfe 1.1*         |
 | Bienenelfe 1.1       | [aleph-alpha.com][aleph-alpha.com]               | [Bienenelfe 1.1][Bienenelfe 1.1]           | Aktualisierte Version von *Bienenelfe 1.* |
 | Bienenelfe 1         | [aleph-alpha.com][aleph-alpha.com]               | [Bienenelfe 1][Bienenelfe 1]               | Ursprünglich *Kolibri 1*                  |
-| Kolibri 1            | [aleph-alpha.com][aleph-alpha.com]               | [Kolibri-1][Kolibri-1]                     |                                           |
-| Teuken 7B            | [www.iais.fraunhofer.de][www.iais.fraunhofer.de] | [Teuken-7B][Teuken-7B]                     |                                           |
+| Kolibri 1            | [aleph-alpha.com][aleph-alpha.com]               | [Kolibri-1][Kolibri-1]                     |                                            |
+| Teuken 7B            | [www.iais.fraunhofer.de][www.iais.fraunhofer.de] | [Teuken-7B][Teuken-7B]                     | OpenGPT-X                                  |
 
 [www.iais.fraunhofer.de]: https://www.iais.fraunhofer.de/de/branchen-themen/themen/generative-ki/opengpt-x.html "https://www.iais.fraunhofer.de"
 [aleph-alpha.com]: https://aleph-alpha.com/bienenelfe/ "https://aleph-alpha.com"
