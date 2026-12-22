@@ -21,11 +21,25 @@ Ist **Ollama** oder **LM Studio** installiert? Dann genügen zwei Befehle für e
 
 ## Übersicht
 
+- [Voraussetzungen](#voraussetzungen)
+- [Installation](#installation)
 - [smolcoder web UI starten](#smolcoder-web-ui-starten)
 - [smol --help](#smol---help)
 - [Screenshot](#screenshot)
 
 ---
+
+## Voraussetzungen
+
+Um **smolcoder** nutzen zu können moss **Node.js** passend zum Betriebssystem installiert sein.
+
+- **Node.js:** https://nodejs.org/en/download (engl.)
+
+## Installation
+
+```
+npm install -g smolcoder
+```
 
 ## smolcoder web UI starten
 
