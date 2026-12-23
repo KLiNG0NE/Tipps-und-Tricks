@@ -21,6 +21,10 @@ Bring modernste Technologie an die Spitze
 
 - [Screenshot](#screenshot)
 
+---
+
+## Screenshot
+
 ![Screenshot](screenshot.jxl)
 
 *Screenshot: 2026-12-23*
