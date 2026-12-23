@@ -8,3 +8,5 @@ https://www.flashml.ai/
 ## Übersicht
 
 - [Screenshot](#screenshot)
+
+![Screenshot](screenshot.jxl)
