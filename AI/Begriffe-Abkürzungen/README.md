@@ -40,8 +40,10 @@ Glossar mit Begriffen und Abkürzungen rund um das Thema Künstliche Intelligenz
   bedeutet, dass ein KI-Modell mehrere nächste Wörter auf einmal vorhersagt, statt sie einzeln zu erzeugen.
   Der Vorteil ist, dass die KI oft schneller Text erzeugen kann; der Nachteil ist, dass falsche Vorhersagen sich auf die folgenden Wörter auswirken können.
 ---
-- **NCM** - Next-Concept Modeling  
+- **NCM** – Next-Concept Modeling  
   Eine Methode, mit der KI Texte Schritt für Schritt vom groben Inhalt bis zu den genauen Formulierungen erzeugt. Statt Wort für Wort zu schreiben, sagt sie mehrere Textbausteine gleichzeitig voraus und fügt nach und nach mehr Details hinzu.
+- Neuralese –  
+  ist die Verständigung zwischen KI-Systemen: Wenn künstliche Intelligenz Informationen austauscht, entstehen eigene Zeichen und Muster. Menschen können sie nicht direkt lesen – Medien nennen das deshalb manchmal eine »Geheimsprache«.
 ---
 - **Prompt** (engl.) – (zu deutsch: u. a. Anweisung)  
   Der Prompt fungiert bei generativen KI-Modellen als zentrale Handlungsaufforderung, die festlegt, was das Modell erstellen soll.
