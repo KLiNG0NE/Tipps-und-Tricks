@@ -5,7 +5,7 @@
 
 KoboldCpp führt KI-Modelle auf dem eigenen Computer aus. *Schreibe Geschichten, führe Rollenspiel-Chats, generiere Musik* und *erstelle Bilder* – ganz kostenlos. Eine Datei, keine Installation.
 
-| KoboldCpp    ||
+| KoboldCpp    | LostRuins Concedo                                                                   |
 |--------------|:-----------------------------------------------------------------------------------:|
 | Website      | [koboldcpp.net](https://koboldcpp.net/ "https://koboldcpp.net")                     |
 | GitHub       | [github.com/lostruins](https://github.com/lostruins/koboldcpp "https://github.com") |
