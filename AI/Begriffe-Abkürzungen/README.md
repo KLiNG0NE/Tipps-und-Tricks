@@ -42,7 +42,7 @@ Glossar mit Begriffen und Abkürzungen rund um das Thema Künstliche Intelligenz
 ---
 - **NCM** – Next-Concept Modeling  
   Eine Methode, mit der KI Texte Schritt für Schritt vom groben Inhalt bis zu den genauen Formulierungen erzeugt. Statt Wort für Wort zu schreiben, sagt sie mehrere Textbausteine gleichzeitig voraus und fügt nach und nach mehr Details hinzu.
-- **Neuralese** –  
+- **Neuralese** – (Kofferwort aus neural (für neuronale Netze) und der Endung -ese)  
   ist die Verständigung zwischen KI-Systemen: Wenn künstliche Intelligenz Informationen austauscht, entstehen eigene Zeichen und Muster. Menschen können sie nicht direkt lesen – Medien nennen das deshalb manchmal eine »Geheimsprache«.
 ---
 - **Prompt** (engl.) – (zu deutsch: u. a. Anweisung)  
