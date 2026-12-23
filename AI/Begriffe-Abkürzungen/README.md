@@ -50,7 +50,7 @@ Glossar mit Begriffen und Abkürzungen rund um das Thema Künstliche Intelligenz
 ---
 - **QAT** – Quantization Aware Training  
   Bei dieser Technik wird das Model bereits mit Quantisierung trainiert, statt ein fertiges Model im Nachhinein zu quantisieren.
-- **Quantisierung** –  
+- **Quantisierung** – (Rundung auf Stufen)  
   Bei KI-Modellen werden die Zahlenwerte des Modells, vor allem seine Gewichte und teils die Aktivierungen, mit weniger Bits gespeichert und gerechnet. – Vorteil: Geringerer Speicher- und Rechenbedarf; Nachteil: Geringere Genaugkeit
 ---
 - **RAG** – Retrieval-Augmented Generation (engl.) (zu deutsch etwa: Abfragegestützte Generierung)  
