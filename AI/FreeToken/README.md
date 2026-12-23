@@ -3,6 +3,8 @@
 
 ![Logo](freetoken.png)
 
+Bring modernste Technologie an die Spitze
+
 https://www.flashml.ai/
 
 ## Übersicht
