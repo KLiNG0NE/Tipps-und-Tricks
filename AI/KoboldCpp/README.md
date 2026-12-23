@@ -3,6 +3,8 @@
 
 <img src="img/Logo-KoboldCpp-bl-ge.png" alt="Logo" width="128"/>
 
+KoboldCpp führt KI-Modelle auf dem eigenen Computer aus. *Schreibe Geschichten, führe Rollenspiel-Chats, generiere Musik* und *erstelle Bilder* – ganz kostenlos. Eine Datei, keine Installation.
+
 | KoboldCpp    ||
 |--------------|:-----------------------------------------------------------------------------------:|
 | Website      | [koboldcpp.net](https://koboldcpp.net/ "https://koboldcpp.net")                     |
@@ -15,6 +17,8 @@
 | Lizenz                   | [AGPL 3.0](https://github.com/LostRuins/koboldcpp/blob/concedo/LICENSE.md) |
 
 [^1]: Prüfe außerdem die konkreten Projektdateien: Ein Projekt kann neben dem Code weitere Komponenten mit eigenen Lizenzbedingungen enthalten. Das sind allgemeine Informationen, keine Rechtsberatung; ich bin kein Anwalt.
+
+---
 
 ## Übersicht ##
 
