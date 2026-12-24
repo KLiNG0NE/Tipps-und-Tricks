@@ -1,15 +1,22 @@
 
 ## OpenCode
 
-- Website: [opencode.ai](https://opencode.ai/ "https://opencode.ai")
-- GitHub: [github.com/anomalyco](https://github.com/anomalyco/opencode "https://github.com")
-
----
-
 ![Logo](opencode.png)
 
 **OpenCode** ist ein kostenloses Open-Source-Programm, das KI beim Programmieren nutzt – man kann es sich wie einen „KI-Programmierkollegen" vorstellen, der direkt im Terminal (bzw. der Eingabeaufforderung) arbeitet.  
 Es existiert zusätzlich eine Desktop-App (Beta) für Windows, macOS und Linux.
+
+| OpenCode                 | Anomaly                                                      |
+|--------------------------|:------------------------------------------------------------:|
+| Website                  | [opencode.ai](https://opencode.ai/de "https://opencode.ai")  |
+| GitHub                   | [github.com/anomalyco](https://github.com/anomalyco/opencode "https://github.com") |
+| OS                       | Win, Mac, Lin                                                |
+| Freeware                 | ✅ |
+| Kommerzielle Nutzung[^1] | ✅ |
+| Open Source              | ✅ |
+| Lizenz[^1]               | [MIT](https://github.com/anomalyco/opencode/blob/HEAD/LICENSE) |
+
+[^1]: Prüfe außerdem die konkreten Projektdateien: Ein Projekt kann neben dem Code weitere Komponenten mit eigenen Lizenzbedingungen enthalten. Das sind allgemeine Informationen, keine Rechtsberatung; ich bin kein Anwalt.
 
 ---
 
