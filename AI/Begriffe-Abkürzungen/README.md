@@ -27,6 +27,9 @@ Glossar mit Begriffen und Abkürzungen rund um das Thema Künstliche Intelligenz
 - **HBM** – High Bandwidth Memory (engl.) – (zu deutsch: Speicher mit hoher Bandbreite)  
   Derzeit hauptsächlich Speicher für Hochleistungsrechner in Rechenzentren; vor allem in Grafikkarten, KI-Beschleunigern und Hochleistungs-SoCs.
 ---
+- **KV-Cache** – Key-Value Cache (engl.) – (zu deutsch: Schlüssel-Wert-Zwischenspeicher)  
+  Beim Erzeugen von Text speichert der Transformer bereits berechnete Schlüssel- und Wertvektoren im KV-Cache, damit er sie für neue Wörter nicht erneut berechnen muss.
+---
 - **LLM** – Large Language Model (engl.)  
   Großes Sprachmodell; die Software-Umsetzung eines mathematischen Sprachmodells, dessen Hauptstärke im Erstellen von Texten liegt
 - **LoRA** – Low-Rank Adaptation (engl.)  
