@@ -1,5 +1,5 @@
 
-# Deepseek Harness
+# DeepSeek Harness
 
 ![Logo](deepseek-harness.png)
 
