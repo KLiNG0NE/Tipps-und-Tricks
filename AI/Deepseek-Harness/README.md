@@ -1,7 +1,7 @@
 
 # Deepseek Harness
 
-![Logo](deeepseek-harness.png)
+![Logo](deepseek-harness.png)
 
 ## Übersicht
 
