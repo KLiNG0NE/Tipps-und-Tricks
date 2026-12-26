@@ -13,6 +13,8 @@
 
 ## Brave Search
 
+Anonyme & unabhängige Suchmaschine ohne Zensur
+
 Website: [search.brave.com](https://search.brave.com/ "https://search.brave.com")
 
 Such-String:
@@ -22,6 +24,8 @@ https://search.brave.com/search?q=%s
 ```
 
 ## Qwant
+
+Die Suchmaschine, die sie als Benutzer und nicht als Produkt bewertet
 
 Website: [www.qwant.com](https://www.qwant.com/ "https://www.qwant.com")
 
