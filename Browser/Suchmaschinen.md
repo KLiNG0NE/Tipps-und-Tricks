@@ -33,7 +33,7 @@ https://search.brave.com/search?q=%s
 
 > Schutz, Privatsphäre, Extra an Sicherheit[^1]
 
-Die Suchmaschine betont, dass statt der meistgesuchten die besten Suchergebnisse angezeigt würden.
+Die Suchmaschine betont, dass nicht die meistgesuchten, sondern die besten Suchergebnisse angezeigt würden.
 
 - **Anbieter:** Duck Duck Go, Inc
 - **Ort**: Pennsylvania 19301, USA
