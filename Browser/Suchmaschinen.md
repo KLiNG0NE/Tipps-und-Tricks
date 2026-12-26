@@ -5,6 +5,7 @@
 ## Übersicht
 
 - [Brave Search](#brave-search)
+- [Qwant](#qwant)
 - [Startpage](#startpage)
 
 ---
@@ -17,6 +18,16 @@ Suchstring:
 
 ```
 https://search.brave.com/search?q=%s
+```
+
+## Qwant
+
+Website: [www.qwant.com](https://www.qwant.com/ "https://www.qwant.com")
+
+Suchstring:
+
+```
+https://www.qwant.com/?q=%s
 ```
 
 ## Startpage
