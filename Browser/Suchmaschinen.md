@@ -33,9 +33,12 @@ https://search.brave.com/search?q=%s
 
 > Schutz, Privatsphäre, Extra an Sicherheit[^1]
 
+Die Suchmaschine betont, dass statt der meistgesuchten die besten Suchergebnisse angezeigt würden.
+
 - **Anbieter:** Duck Duck Go, Inc
 - **Ort**: Pennsylvania 19301, USA
 - **Website:** [duckduckgo.com](https://duckduckgo.com/ "https://duckduckgo.com")
+- **Suchindex:** 400+ Quellen wie Wikipedia, Bing, Yahoo, Yandex, …
 
 Such-String:
 
