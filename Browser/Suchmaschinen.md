@@ -21,8 +21,7 @@
 - **Anbieter:** Brave Software Inc.
 - **Ort:** San Francisco, USA
 - **Website:** [search.brave.com](https://search.brave.com/ "https://search.brave.com")
-
-Brave nutzt einen eigenen Index.
+- **Suchindex:** Eigener Index
 
 Such-String:
 
