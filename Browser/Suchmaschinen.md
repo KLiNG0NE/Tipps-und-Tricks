@@ -18,6 +18,8 @@
 
 > Anonyme & unabhängige Suchmaschine ohne Zensur[^1]
 
+Legt Wert auf die Privatsphäre des Nutzers, so dass Tracking und Werbung herausgefiltert werden.
+
 - **Betreiber:** Brave Software Inc.
 - **Sitz:** San Francisco, USA
 - **Website:** [search.brave.com](https://search.brave.com/ "https://search.brave.com")
