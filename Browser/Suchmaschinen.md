@@ -10,7 +10,7 @@
 
 ## Startpage
 
-URL: [www.startpage.com](https://www.startpage.com/ "https://www.startpage.com")
+Website: [www.startpage.com](https://www.startpage.com/ "https://www.startpage.com")
 
 Suchstring:
 
