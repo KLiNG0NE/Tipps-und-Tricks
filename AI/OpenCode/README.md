@@ -82,6 +82,12 @@ opencode service stop
 Die sys­tem­weite Konfigurations-Datei befindet sich in folgendem Ordner:
 
 ```
+%ProgramData%\opencode
+```
+
+bzw.
+
+```
 C:\ProgramData\opencode\opencode.json
 ```
 
