@@ -6,6 +6,7 @@
 
 - [Brave Search](#brave-search)
 - [Qwant](#qwant)
+- [SearXNG](#searxng)
 - [Startpage](#startpage)
 
 ---
@@ -29,6 +30,12 @@ Suchstring:
 ```
 https://www.qwant.com/?q=%s
 ```
+
+## SearXNG
+
+SearXNG ist eine Meta-Suchmaschine.
+
+Website: 
 
 ## Startpage
 
