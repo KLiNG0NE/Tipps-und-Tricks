@@ -32,7 +32,7 @@ Website: [duckduckgo.com](https://duckduckgo.com/ "https://duckduckgo.com")
 Such-String:
 
 ```
-https://duckduckgo.com/
+https://duckduckgo.com/?q=%s
 ```
 
 ## Qwant
