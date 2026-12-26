@@ -18,8 +18,8 @@
 
 > Anonyme & unabhängige Suchmaschine ohne Zensur[^1]
 
-- **Anbieter:** Brave Software Inc.
-- **Ort:** San Francisco, USA
+- **Betreiber:** Brave Software Inc.
+- **Sitz:** San Francisco, USA
 - **Website:** [search.brave.com](https://search.brave.com/ "https://search.brave.com")
 - **Suchindex:** Eigener Index
 
@@ -35,8 +35,8 @@ https://search.brave.com/search?q=%s
 
 Die Suchmaschine betont, dass nicht die meistgesuchten, sondern die besten Suchergebnisse angezeigt würden.
 
-- **Anbieter:** Duck Duck Go, Inc
-- **Ort**: Pennsylvania 19301, USA
+- **Betreiber:** Duck Duck Go, Inc
+- **Sitz**: Pennsylvania 19301, USA
 - **Website:** [duckduckgo.com](https://duckduckgo.com/ "https://duckduckgo.com")
 - **Suchindex:** 400+ Quellen wie Wikipedia, Bing, Yahoo, Yandex, …
 
@@ -54,10 +54,10 @@ Suchmaschine, mit deren Gewinnen ökologische Ziele verfolgt werden.
 
 <table>
   <tr>
-    <td>Anbieter:</td><td>Ecosia GmbH</td>
+    <td>Betreiber:</td><td>Ecosia GmbH</td>
   </tr>
   <tr>
-    <td>Ort:</td><td>Berlin, Deutschland</td>
+    <td>Sitz:</td><td>Berlin, Deutschland</td>
   </tr>
   <tr>
     <td>Website:</td><td><a href="https://www.ecosia.org/" title="https://www.ecosia.org">www.ecosia.org</a></td>
@@ -80,7 +80,7 @@ https://www.ecosia.org/search?q=test
 > Die Suchmaschine, die Sie als Nutzer und nicht als Produkt bewertet[^1]
 
 - Betreiber: QWANT S.A.S.
-- Ort: Paris, Frankreich
+- Sitz: Paris, Frankreich
 - Website: [www.qwant.com](https://www.qwant.com/ "https://www.qwant.com")
 - Index: Eigener Web-Crawler, Bing, Staan
 
@@ -94,11 +94,11 @@ https://www.qwant.com/?q=%s
 
 > SearXNG ist eine Metasuchmaschine. Die Nutzer werden weder nachverfolgt noch werden Profile von ihnen erstellt.[^1]
 
-Website: [searx.space](https://searx.space/ "https://searx.space") (Übersicht verschiedener Anbieter)
+- Betreiber: Unterschiedliche Betreiber
+- Website: [searx.space](https://searx.space/ "https://searx.space") (Übersicht verschiedener Anbieter)
+- Quellcode: [github.com/searxng](https://github.com/searxng/searxng "https://github.com")
 
-Quellcode: [github.com/searxng](https://github.com/searxng/searxng "https://github.com")
-
-Such-String:
+Such-String: Verschiedene fremde Suchmaschinen und Datenbanken/Wikis
 
 ```
 https://search.hbubli.cc/search?q=%s
@@ -108,7 +108,9 @@ https://search.hbubli.cc/search?q=%s
 
 > Die sicherste Suchmaschine der Welt[^1]
 
-Website: [www.startpage.com](https://www.startpage.com/ "https://www.startpage.com")
+- Betreiber: Surfboard Holding B.V.
+- Sitz: Den Haag, Niederlande
+- Website: [www.startpage.com](https://www.startpage.com/ "https://www.startpage.com")
 
 Such-String:
 
