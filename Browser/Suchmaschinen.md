@@ -111,6 +111,7 @@ https://search.hbubli.cc/search?q=%s
 - Betreiber: Surfboard Holding B.V.
 - Sitz: Den Haag, Niederlande
 - Website: [www.startpage.com](https://www.startpage.com/ "https://www.startpage.com")
+- Suchindex: Google
 
 Such-String:
 
