@@ -5,6 +5,7 @@
 
 ## Übersicht
 
+- [DuckDuckGo](#duckduckgo)
 - [Brave Search](#brave-search)
 - [Qwant](#qwant)
 - [SearXNG](#searxng)
@@ -22,6 +23,16 @@ Such-String:
 
 ```
 https://search.brave.com/search?q=%s
+```
+
+## DuckDuckGo
+
+Website: [duckduckgo.com](https://duckduckgo.com/ "https://duckduckgo.com")
+
+Such-String:
+
+```
+https://duckduckgo.com/
 ```
 
 ## Qwant
