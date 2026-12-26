@@ -50,6 +50,8 @@ https://duckduckgo.com/?q=%s
 
 > Die Suchmaschine, die Bäume pflanzt[^1]
 
+Suchmaschine, mit deren Gewinnen ökologische Ziele verfolgt werden.
+
 <table>
   <tr>
     <td>Anbieter:</td><td>Ecosia GmbH</td>
