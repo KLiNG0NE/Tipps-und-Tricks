@@ -48,7 +48,20 @@ https://duckduckgo.com/?q=%s
 
 > Die Suchmaschine, die Bäume pflanzt[^1]
 
-Website: [www.ecosia.org](https://www.ecosia.org/ "https://www.ecosia.org")
+<table>
+  <tr>
+    <td>Anbieter:</td><td>Ecosia GmbH</td>
+  </tr>
+  <tr>
+    <td>Ort:</td><td>Berlin, Deutschland</td>
+  </tr>
+  <tr>
+    <td>Website:</td><td><a href="https://www.ecosia.org/" title="https://www.ecosia.org">www.ecosia.org</a></td>
+  </tr>
+  <tr>
+    <td>Suchindex:</td><td>Staan, Google, Bing</td>
+  </tr>
+</table>
 
 Such-String:
 
