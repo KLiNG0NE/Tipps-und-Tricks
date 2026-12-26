@@ -6,6 +6,7 @@
 ## Übersicht
 
 - [DuckDuckGo](#duckduckgo)
+- [Ecosia](#ecosia)
 - [Brave Search](#brave-search)
 - [Qwant](#qwant)
 - [SearXNG](#searxng)
@@ -33,6 +34,18 @@ Such-String:
 
 ```
 https://duckduckgo.com/?q=%s
+```
+
+## Ecosia
+
+Die Suchmaschine, die Bäume pflanzt
+
+Website: [www.ecosia.org](https://www.ecosia.org/ "https://www.ecosia.org")
+
+Such-String:
+
+```
+https://www.ecosia.org/search?q=test
 ```
 
 ## Qwant
