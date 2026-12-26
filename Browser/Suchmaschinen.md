@@ -79,7 +79,10 @@ https://www.ecosia.org/search?q=test
 
 > Die Suchmaschine, die Sie als Nutzer und nicht als Produkt bewertet[^1]
 
-Website: [www.qwant.com](https://www.qwant.com/ "https://www.qwant.com")
+- Betreiber: QWANT S.A.S.
+- Ort: Paris, Frankreich
+- Website: [www.qwant.com](https://www.qwant.com/ "https://www.qwant.com")
+- Index: Eigener Web-Crawler, Bing, Staan
 
 Such-String:
 
