@@ -18,7 +18,9 @@
 
 > Anonyme & unabhängige Suchmaschine ohne Zensur[^1]
 
-Website: [search.brave.com](https://search.brave.com/ "https://search.brave.com")
+- **Anbieter:** Brave Software Inc.
+- **Ort:** USA
+- **Website:** [search.brave.com](https://search.brave.com/ "https://search.brave.com")
 
 Such-String:
 
@@ -30,7 +32,9 @@ https://search.brave.com/search?q=%s
 
 > Schutz, Privatsphäre, Extra an Sicherheit[^1]
 
-Website: [duckduckgo.com](https://duckduckgo.com/ "https://duckduckgo.com")
+- **Anbieter:** Duck Duck Go, Inc
+- **Ort**: Pennsylvania 19301, USA
+- **Website:** [duckduckgo.com](https://duckduckgo.com/ "https://duckduckgo.com")
 
 Such-String:
 
