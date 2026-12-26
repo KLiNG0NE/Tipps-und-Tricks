@@ -19,7 +19,7 @@
 > Anonyme & unabhängige Suchmaschine ohne Zensur[^1]
 
 - **Anbieter:** Brave Software Inc.
-- **Ort:** USA
+- **Ort:** San Francisco, USA
 - **Website:** [search.brave.com](https://search.brave.com/ "https://search.brave.com")
 
 Such-String:
