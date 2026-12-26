@@ -35,7 +35,7 @@ https://www.qwant.com/?q=%s
 
 SearXNG ist eine Meta-Suchmaschine.
 
-Website: 
+Website: https://searx.space/ (Übersicht verschiedener Anbieter)
 
 ## Startpage
 
