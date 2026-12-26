@@ -99,6 +99,20 @@ Die benutzerspezifische Konfiguration liegt unter:
 %USERPROFILE%\.config\opencode\opencode.json
 ```
 
+bzw.
+
+```
+C:\Users\Niemand\.config\opencode
+```
+
+oder auch
+
+```
+C:\Benutzer\[Benutzername]\.config\opencode
+```
+
+[Benutzername] durch den entsprechenden Namen des gewünschten Nutzers ersetzen.
+
 ---
 
 ### AGENTS.md
