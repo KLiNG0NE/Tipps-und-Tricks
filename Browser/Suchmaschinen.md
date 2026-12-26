@@ -1,3 +1,4 @@
+
 # Tipps-und-Tricks / Browser / Suchmaschinen
 
 ---
@@ -13,7 +14,7 @@
 
 ## Brave Search
 
-Anonyme & unabhängige Suchmaschine ohne Zensur
+Anonyme & unabhängige Suchmaschine ohne Zensur[^1]
 
 Website: [search.brave.com](https://search.brave.com/ "https://search.brave.com")
 
@@ -25,7 +26,7 @@ https://search.brave.com/search?q=%s
 
 ## Qwant
 
-Die Suchmaschine, die sie als Benutzer und nicht als Produkt bewertet
+Die Suchmaschine, die sie als Benutzer und nicht als Produkt bewertet[^1]
 
 Website: [www.qwant.com](https://www.qwant.com/ "https://www.qwant.com")
 
@@ -37,7 +38,7 @@ https://www.qwant.com/?q=%s
 
 ## SearXNG
 
-SearXNG ist eine Meta-Suchmaschine. Es wird keine eigene Such-Datenbank betrieben, sondern andere Suchmaschinen abgefragt.
+SearXNG ist eine Metasuchmaschine. Die Nutzer werden weder nachverfolgt noch werden Profile von ihnen erstellt.[^1]
 
 Website: [searx.space](https://searx.space/ "https://searx.space") (Übersicht verschiedener Anbieter)
 
@@ -51,6 +52,8 @@ https://search.hbubli.cc/search?q=%s
 
 ## Startpage
 
+Die sicherste Suchmaschine der Welt[^1]
+
 Website: [www.startpage.com](https://www.startpage.com/ "https://www.startpage.com")
 
 Such-String:
@@ -60,3 +63,5 @@ https://www.startpage.com/sp/search?query=%s
 ```
 
 ---
+
+[^1]: Claim des Herstellers
