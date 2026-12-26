@@ -4,9 +4,20 @@
 
 ## Übersicht
 
+- [Brave Search](#brave-search)
 - [Startpage](#startpage)
 
 ---
+
+## Brave Search
+
+Website: [search.brave.com](https://search.brave.com/ "https://search.brave.com")
+
+Suchstring:
+
+```
+https://search.brave.com/search?q=%s
+```
 
 ## Startpage
 
