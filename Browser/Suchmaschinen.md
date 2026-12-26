@@ -67,6 +67,8 @@ Suchmaschine, mit deren Gewinnen ökologische Ziele verfolgt werden.
   </tr>
 </table>
 
+*Staan* ist der Suchindex der mitgegründeten European Search Perspective (EUSP)
+
 Such-String:
 
 ```
