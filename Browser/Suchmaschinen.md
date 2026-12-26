@@ -26,7 +26,7 @@ https://search.brave.com/search?q=%s
 
 ## Qwant
 
-Die Suchmaschine, die sie als Benutzer und nicht als Produkt bewertet[^1]
+Die Suchmaschine, die Sie als Nutzer und nicht als Produkt bewertet[^1]
 
 Website: [www.qwant.com](https://www.qwant.com/ "https://www.qwant.com")
 
