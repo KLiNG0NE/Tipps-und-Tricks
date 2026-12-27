@@ -13,6 +13,8 @@ Zeigt die Zeit an.
 
 ### Vorlage
 
+#### Command-Array
+
 ```json
 {
   "mcp": {
@@ -30,7 +32,9 @@ Zeigt die Zeit an.
 }
 ```
 
-Cursor-Notation (z.B. Für LM Studio):
+#### Cursor-Notation
+
+(z.B. Für LM Studio)
 
 ```json
 {
