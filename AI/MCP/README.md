@@ -30,19 +30,17 @@ Zeigt die Zeit an.
 }
 ```
 
-Für LM Studio:
+Cursor-Notation (z.B. Für LM Studio):
 
 ```json
 {
-  "mcp": {
-    "servers": {
-      "time": {
-        "command": "uvx",
-        "args": [
-          "mcp-server-time",
-          "--local-timezone=Europe/Berlin"
-        ]
-      }
+  "mcpServers": {
+    "time": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-time",
+        "--local-timezone=Europe/Berlin"
+      ]
     }
   }
 }
