@@ -14,6 +14,7 @@ Glossar mit Begriffen und Abkürzungen rund um das Thema Künstliche Intelligenz
   Gibt an, wie stark der Prompt beachtet werden soll. Niedriger Wert = wenig Beachtung; hoher Wert = hohe Beachtung
 - **CLIP** – Contrastive Language–Image Pre-training (engl.)  
   Zu Deutsch etwa „kontrastives Vorab-Training von Sprache und Bildern“. – Ein KI-Modell, das Bilder und Text so verbindet, dass es bewerten kann, wie gut eine Beschreibung zu einem Bild passt.
+- **CDE** – Code-Driven Execution (engl.) (zu deutsch Code-gesteuerte Ausführung)
 ---
 - **DiT** – Diffusion Transformer (engl.)  
   Architektur, die Diffusionsmodelle mit Transformer-Netzwerken kombiniert
