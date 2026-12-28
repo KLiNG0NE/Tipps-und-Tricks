@@ -1,6 +1,9 @@
 
 # Pinokio
 
+![Logo](pinokio.png)
+
+Website:  
 https://pinokio.co/
 
 ## Screenshot
