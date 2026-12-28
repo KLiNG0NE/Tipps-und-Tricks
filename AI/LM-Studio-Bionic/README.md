@@ -5,7 +5,11 @@
 
 **Der Agent für Ihren Computer**  
 Bionic ist der Agent von LM Studio für offene Modelle.  
-Von Haus aus lokal. Entwickelt für Kreativität, Arbeit und Programmierung.
+Von Haus aus lokal. Entwickelt für Kreativität, Arbeit und Programmierung.[^2]
+
+[^2]: Übersetzung des Claims der Website.
+
+---
 
 | LM Studio Bionic         | Element Labs, Inc. |
 |--------------------------|:---:|
