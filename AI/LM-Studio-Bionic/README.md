@@ -9,8 +9,6 @@ Von Haus aus lokal. Entwickelt für Kreativität, Arbeit und Programmierung.[^2]
 
 [^2]: Übersetzung des Claims der Website.
 
----
-
 | LM Studio Bionic         | Element Labs, Inc. |
 |--------------------------|:---:|
 | Website                  | [lmstudio.ai](https://lmstudio.ai/) |
