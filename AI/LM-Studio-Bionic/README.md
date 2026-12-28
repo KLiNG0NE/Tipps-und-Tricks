@@ -20,7 +20,7 @@ Von Haus aus lokal. Entwickelt für Kreativität, Arbeit und Programmierung.
 
 ## Übersicht
 
-- [MCP](#mcp)]
+- [MCP](#mcp)
 - [Screenshot](#screenshot)
 
 ## MCP
