@@ -36,7 +36,7 @@ YaCyLogo_120ppi.png
 ## Einstellungen
 
 ```
-C:\Users\%USERNAME%\AppData\Local\YaCy\DATA\SETTINGS
+C:\Users\%USERNAME%\AppData\Local\YaCy\DATA\SETTINGS\yacy.conf
 ```
 
 ---
