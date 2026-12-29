@@ -30,7 +30,7 @@
     <td>Veröffentlicht:</td><td>2026-12-21</td>
   </tr>
   <tr>
-    <td>Technik:</td><td>GPT</td>
+    <td>Technik:</td><td>GPT, Constitutional AI, RLHF</td>
   </tr>
   <tr>
     <td>Betreiber:</td><td>Anthropic PBC</td>
