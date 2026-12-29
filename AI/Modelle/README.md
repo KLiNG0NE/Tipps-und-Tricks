@@ -48,6 +48,8 @@
 
 ### DeepSeek
 
+DeepSeek hat seine KI-Modelle von Anfang an so entwickelt, dass sie möglichst wenig Rechenleistung benötigen.
+
 <table>
   <tr>
     <td>Aktuelles Modell:</td><td>V4-Pro </td>
