@@ -40,12 +40,6 @@
   </tr>
 </table>
 
-- Aktuelles Modell: Claude Opus 5.6 (2026-12-21)
-- Betreiber: Anthropic PBC
-- Sitz: San Francisco, Kalifornien, Vereinigte Staaten
-- Gründung: 2021
-- Erste Veröffentlichung: 2023-03
-
 ### DeepSeek
 
 - Hangzhou DeepSeek Artificial Intelligence Basic Technology Research Co., Ltd.
