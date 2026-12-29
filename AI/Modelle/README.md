@@ -4,6 +4,7 @@
 
 ## Übersicht
 
+- Large Language Models (LLM)
 - [Interessante Modelle](#interessante-modelle)
 - [Bekannte Modellfamilien][#bekannte-modellfamilien]
 - Training
@@ -44,8 +45,26 @@
 
 ### DeepSeek
 
-- Hangzhou DeepSeek Artificial Intelligence Basic Technology Research Co., Ltd.
-- 2025
+<table>
+  <tr>
+    <td>Aktuelles Modell:</td><td></td>
+  </tr>
+  <tr>
+    <td>Veröffentlicht:</td><td></td>
+  </tr>
+  <tr>
+    <td>Betreiber:</td><td>Hangzhou DeepSeek Artificial Intelligence Basic Technology Research Co., Ltd.</td>
+  </tr>
+  <tr>
+    <td>Sitz:</td><td></td>
+  </tr>
+  <tr>
+    <td>Gründung:</td><td></td>
+  </tr>
+  <tr>
+    <td>Erste Veröffentlichung:</td><td>2025</td>
+  </tr>
+</table>
 
 ### Gemini
 
