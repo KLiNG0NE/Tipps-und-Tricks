@@ -19,8 +19,32 @@
 
 ### Claude
 
-- Anthropic
-- 2023-03
+<table>
+  <tr>
+    <td>Aktuelles Modell:</td><td>Claude Opus 5.6</td>
+  </tr>
+  <tr>
+    <td>Veröffentlicht:</td><td>2026-12-21</td>
+  </tr>
+  <tr>
+    <td>Betreiber:</td><td>Anthropic PBC</td>
+  </tr>
+  <tr>
+    <td>Sitz:</td><td>San Francisco, Kalifornien, Vereinigte Staaten</td>
+  </tr>
+  <tr>
+    <td>Gründung:</td><td>2021</td>
+  </tr>
+  <tr>
+    <td>Erste Veröffentlichung:</td><td>2023-03</td>
+  </tr>
+</table>
+
+- Aktuelles Modell: Claude Opus 5.6 (2026-12-21)
+- Betreiber: Anthropic PBC
+- Sitz: San Francisco, Kalifornien, Vereinigte Staaten
+- Gründung: 2021
+- Erste Veröffentlichung: 2023-03
 
 ### DeepSeek
 
