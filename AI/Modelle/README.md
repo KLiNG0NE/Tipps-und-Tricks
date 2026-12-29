@@ -19,6 +19,8 @@
 
 ### Claude
 
+*Claude* wird vor allem für die Softwareentwicklung mit Claude Code genutzt. Außerdem verwendet Claude Constitutional AI – ein von Anthropic entwickeltes Trainingsverfahren, das dabei helfen soll, die Antworten des KI-Systems an ethischen und rechtlichen Vorgaben auszurichten (AI-Alignment).
+
 <table>
   <tr>
     <td>Aktuelles Modell:</td><td>Claude Opus 5.6</td>
