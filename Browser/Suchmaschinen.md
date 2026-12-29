@@ -11,6 +11,7 @@
 - [Qwant](#qwant)
 - [SearXNG](#searxng)
 - [Startpage](#startpage)
+- [Yacy](#yacy)
 
 ---
 
