@@ -30,6 +30,9 @@
     <td>Veröffentlicht:</td><td>2026-12-21</td>
   </tr>
   <tr>
+    <td>Technik:</td><td>GPT</td>
+  </tr>
+  <tr>
     <td>Betreiber:</td><td>Anthropic PBC</td>
   </tr>
   <tr>
@@ -43,28 +46,29 @@
   </tr>
 </table>
 
-- GPT
-
 ### DeepSeek
 
 <table>
   <tr>
-    <td>Aktuelles Modell:</td><td></td>
+    <td>Aktuelles Modell:</td><td>V4-Pro </td>
   </tr>
   <tr>
-    <td>Veröffentlicht:</td><td></td>
+    <td>Technik:</td><td>MoE 1,6Bio/39Mia</td>
+  </tr>
+  <tr>
+    <td>Veröffentlicht:</td><td>2026-04-24</td>
   </tr>
   <tr>
     <td>Betreiber:</td><td>Hangzhou DeepSeek Artificial Intelligence Basic Technology Research Co., Ltd.</td>
   </tr>
   <tr>
-    <td>Sitz:</td><td></td>
+    <td>Sitz:</td><td>Hangzhou, Zhejiang, China</td>
   </tr>
   <tr>
-    <td>Gründung:</td><td></td>
+    <td>Gründung:</td><td>2023-04</td>
   </tr>
   <tr>
-    <td>Erste Veröffentlichung:</td><td>2025</td>
+    <td>Erste Veröffentlichung:</td><td>2025-01</td>
   </tr>
 </table>
 
