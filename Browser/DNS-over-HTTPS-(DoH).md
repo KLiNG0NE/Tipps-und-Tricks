@@ -65,3 +65,4 @@ Meiner Erfahrung nach, muss das "https://" nicht mit angegeben werden, schadet a
 
 Quelle: [dnsprivacy.org](https://dnsprivacy.org/public_resolvers/)  
 Weitere DNS-Resolver: [github.com/curl](https://github.com/curl/curl/wiki/DNS-over-HTTPS#publicly-available-servers)
+Deutscher Anbieter: [github.com/hagezi](https://github.com/hagezi/dns-servers)
