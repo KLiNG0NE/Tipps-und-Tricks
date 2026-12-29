@@ -13,7 +13,7 @@ Bei DNS over HTTPS werden anfragen an den DNS-Server verschlüsselt übertragen.
 
 ## Chrome
 
-⁝ (Drei-Punkte-Menü) -> Einstellungen -> Datenschutz und Sicherheit -> Sicheres DNS verwenden
+⁝ (Drei-Punkte-Menü) → Einstellungen → Datenschutz und Sicherheit → Sicheres DNS verwenden
 
 ![Google Chrome – Sicheres DNS verwenden](img/Google-Chrome-Sicheres-DNS-verwenden.png)
 
@@ -23,7 +23,7 @@ Hier einen Anbieter wählen oder manuell konfigurieren.
 
 ## Firefox
 
-☰ (Burger-Menü) -> Einstellungen -> Datenschutz & Sicherheit -> DNS über HTTPS
+☰ (Burger-Menü) → Einstellungen → Datenschutz & Sicherheit → DNS über HTTPS
 
 ![Firefox – Maximaler Schutz](img/Firefox-Maximaler-Schutz.png)
 
@@ -37,7 +37,7 @@ Hier einen Anbieter wählen oder manuell konfigurieren.
 
 ## Brave
 
-☰ (Burger-Menü) -> Einstellungen -> Datenschutz und Sicherheit -> Sicherheit -> Erweitert -> Sicheres DNS verwenden
+☰ (Burger-Menü) → Einstellungen → Datenschutz und Sicherheit → Sicherheit → Erweitert → Sicheres DNS verwenden
 
 ![Brave – Sicheres DNS verwenden](img/Brave-Sicheres-DNS-verwenden.png)
 
