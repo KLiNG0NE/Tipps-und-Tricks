@@ -43,6 +43,8 @@
   </tr>
 </table>
 
+- GPT
+
 ### DeepSeek
 
 <table>
