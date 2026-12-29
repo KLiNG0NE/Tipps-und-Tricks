@@ -5,9 +5,9 @@
 ## Übersicht
 
 - Large Language Models (LLM)
-- [Interessante Modelle](#interessante-modelle)
-- [Bekannte Modellfamilien][#bekannte-modellfamilien]
-- Training
+  - [Interessante Modelle](#interessante-modelle)
+  - [BBekannte Modellreihen](#bekannte-modellreihen)
+  - Training
 
 ---
 
