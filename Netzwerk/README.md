@@ -1,6 +1,11 @@
 
 # YaCy
 
+(Der Name stammt ursprünglich von *"Yet another Cyberspace",* ausgesprochen wie englisch *"ya see".*)
+
+- Website: https://yacy.net/
+- 
+
 ## Installationsordner
 
 ```
