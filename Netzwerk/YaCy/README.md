@@ -52,6 +52,10 @@ YaCyLogo_120ppi.png
 C:\Users\%USERNAME%\AppData\Local\YaCy\DATA\SETTINGS\yacy.conf
 ```
 
+### Wichtige Einstellungen
+
+- promoteChatPageGreeting
+
 ---
 
 [KLiNG0NE][kling] | [Tipps und Tricks][tut] | [Netzwerk][netzwerk]
