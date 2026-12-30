@@ -9,6 +9,7 @@ Suchmaschine
 
 - Website: [yacy.net](https://yacy.net/ "https://yacy.net")
 - Download: [yacy.net](https://yacy.net/download_installation/ "https://yacy.net")
+- Aktuelle Version: YaCy v1.942 (2026-08-15)
 - Entwickler: Michael Christen
 - Erscheinungsjahr: 2004
 
