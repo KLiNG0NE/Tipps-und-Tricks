@@ -1,6 +1,6 @@
 
 # Tipps-und-Tricks / Netzwerk
 
-- YaCy - Suchmaschine
+- [YaCy](YaCy/README.md) - Suchmaschine
 
 ---
