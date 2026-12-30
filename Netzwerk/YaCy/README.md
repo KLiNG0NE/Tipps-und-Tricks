@@ -10,6 +10,7 @@ Suchmaschine
 - Website: [yacy.net](https://yacy.net/ "https://yacy.net")
 - Download: [yacy.net](https://yacy.net/download_installation/ "https://yacy.net")
 - Entwickler: Michael Christen
+- Erscheinungsjahr: 2004
 
 ## Installations-Ordner
 
