@@ -1,6 +1,8 @@
 
 # YaCy
 
+![Logo](yacy.png)
+
 Suchmaschine
 
 (Der Name stammt ursprünglich von *"Yet another Cyberspace",* ausgesprochen wie englisch *"ya see".*)
