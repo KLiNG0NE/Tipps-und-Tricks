@@ -3,9 +3,9 @@
 
 ![Logo](yacy.png)
 
-YaCy ist eine Open Source-Suchmaschine.
+*YaCy*[^1] ist eine Open Source-Suchmaschine.
 
-(Der Name stammt ursprünglich von *"Yet another Cyberspace",* ausgesprochen wie englisch *"ya see".*)
+[^1]: Der Name stammt ursprünglich von *"Yet another Cyberspace",* ausgesprochen wie englisch *"ya see".*
 
 - Website: [yacy.net](https://yacy.net/ "https://yacy.net")
 - Download: [yacy.net](https://yacy.net/download_installation/ "https://yacy.net")
