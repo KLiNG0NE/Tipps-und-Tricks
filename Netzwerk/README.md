@@ -8,7 +8,7 @@ Suchmaschine
 - Website: [yacy.net](https://yacy.net/ "https://yacy.net")
 - Download: [yacy.net](https://yacy.net/download_installation/ "https://yacy.net")
 
-## Installationsordner
+## Installations-Ordner
 
 ```
 C:\Users\%USERNAME%\AppData\Local\Programs\YaCy\
