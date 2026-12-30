@@ -1,10 +1,12 @@
 
 # YaCy
 
+Suchmaschine
+
 (Der Name stammt ursprünglich von *"Yet another Cyberspace",* ausgesprochen wie englisch *"ya see".*)
 
-- Website: https://yacy.net/
-- 
+- Website: [yacy.net](https://yacy.net/ "https://yacy.net")
+- Download: [yacy.net](https://yacy.net/download_installation/ "https://yacy.net")
 
 ## Installationsordner
 
