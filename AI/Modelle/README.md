@@ -52,7 +52,7 @@ DeepSeek hat seine KI-Modelle von Anfang an so entwickelt, dass sie möglichst w
 
 <table>
   <tr>
-    <td>Aktuelles Modell:</td><td>V4-Pro </td>
+    <td>Aktuelles Modell:</td><td>DeepSeek V4-Pro </td>
   </tr>
   <tr>
     <td>Technik:</td><td>MoE 1,6Bio/39Mia</td>
@@ -73,6 +73,8 @@ DeepSeek hat seine KI-Modelle von Anfang an so entwickelt, dass sie möglichst w
     <td>Erste Veröffentlichung:</td><td>2025-01</td>
   </tr>
 </table>
+
+DeepSeek ist für Open-Weight-Modelle bekannt.
 
 ### Gemini
 
