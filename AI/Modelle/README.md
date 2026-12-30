@@ -15,6 +15,7 @@
 
 - https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF
 - https://huggingface.co/LoyalAI/Underdog-Saluki-27B-1.0
+- https://huggingface.co/unsloth/Olmo-3-7B-Think-GGUF
 
 ## Bekannte Modellreihen
 
