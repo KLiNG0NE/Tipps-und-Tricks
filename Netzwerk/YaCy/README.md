@@ -36,31 +36,31 @@
 ## Installations-Ordner
 
 ```
-C:\Users\%USERNAME%\AppData\Local\Programs\YaCy\
+%LOCALAPPDATA%\Programs\YaCy\
 ```
 
 ## YaCy starten
 
 ```
-C:\Users\%USERNAME%\AppData\Local\Programs\YaCy\startYACY.bat
+%LOCALAPPDATA%\YaCy\startYACY.bat
 ```
 
 ## YaCy im Debug-Modus starten
 
 ```
-C:\Users\%USERNAME%\AppData\Local\Programs\YaCy\startYACY_debug.bat
+%LOCALAPPDATA%\YaCy\startYACY_debug.bat
 ```
 
 ## YaCy beenden
 
 ```
-C:\Users\%USERNAME%\AppData\Local\Programs\YaCy\stopYACY.bat
+%LOCALAPPDATA%\YaCy\stopYACY.bat
 ```
 
 ## Logo
 
 ```
-C:\Users\%USERNAME%\AppData\Local\Programs\YaCy\htroot\env\grafics
+%LOCALAPPDATA%\YaCy\htroot\env\grafics
 ```
 
 YaCyLogo_120ppi.png
@@ -68,7 +68,7 @@ YaCyLogo_120ppi.png
 ## Einstellungen
 
 ```
-C:\Users\%USERNAME%\AppData\Local\YaCy\DATA\SETTINGS\yacy.conf
+%LOCALAPPDATA%\YaCy\DATA\SETTINGS\yacy.conf
 ```
 
 ### Wichtige Einstellungen
