@@ -6,6 +6,8 @@
 
 *Webmin* dient zur grafischen Verwaltung des Servers.
 
+![Logo](webmin.png)
+
 <table>
   <tr>
     <td>Website:</td><td><a href="https://webmin.com/" title="https://webmin.com">webmin.com</a></td>
