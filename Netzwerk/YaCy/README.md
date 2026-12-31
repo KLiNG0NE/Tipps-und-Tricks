@@ -77,6 +77,8 @@ YaCyLogo_120ppi.png
 |---|---|---|
 | promoteChatPageGreeting | Private Chat with Your Own Knowledge | Chatseite - Begrüßungstext |
 
+- Vorlage: [github.com/yacy](https://github.com/yacy/yacy_search_server/blob/master/defaults/yacy.init)
+
 *Quelle:* [yacy.net](https://yacy.net/operation/yacy_conf/ "https://yacy.net")
 
 ---
