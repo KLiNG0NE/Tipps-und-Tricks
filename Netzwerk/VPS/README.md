@@ -51,9 +51,11 @@ Nun kann die grafische Benutzeroberfläche im Browser aufgerufen werden:
 https://<Deine-Server-IP>:10000
 ```
 
-Der Text von ``<Deine-Server-IP>`` muss nat. mit der eigenen IP bzw. URL ausgetauscht werden.
+- Der Text von ``<Deine-Server-IP>`` muss mit der eigenen IP bzw. URL ausgetauscht werden.
 
 Bei lokaler Installation z. B. ``https://127.0.0.1:10000``.
+
+- Falls keine Verschlüsselung mit SSL genutzt werden kann, muss ``https`` gegen ``http`` getauscht werden.
 
 > Bei einer vorhandenen *Firewall* sollte der ``Port 10000`` freigegeben werden.
 
