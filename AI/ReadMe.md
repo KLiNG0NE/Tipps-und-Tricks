@@ -96,6 +96,7 @@ Mit diesen Programmen ist es besonders einfach, den Einstig in die Welt der AI z
 - [Pi Coding Agent](https://pi.dev/ "https://pi.dev") (engl.)
 - [OpenClaw](https://openclaw.ai/ "https://openclaw.ai") (engl.)
 - [Hermes Agent](https://hermes-agent.nousresearch.com/ "https://hermes-agent.nousresearch.com") (engl.)
+- [Orca](https://orca.dev/ "https://orca.dev") (engl.)
 
 ---
 
