@@ -20,6 +20,8 @@ Tipps und Tricks für Computer und Internet
   </tr>
 </table>
 
+---
+
 ### Installation
 
 #### Installation per Skript-Unterstützung
@@ -46,6 +48,8 @@ Nun kann *webmin* per ``apt-get`` installiert werden:
 sudo apt-get install webmin --install-recommends
 ```
 
+---
+
 ### Webmin WebUI aufrufen
 
 Nun kann die grafische Benutzeroberfläche im Browser aufgerufen werden:
@@ -63,6 +67,8 @@ Bei lokaler Installation z. B. ``https://127.0.0.1:10000``.
 > Bei einer vorhandenen *Firewall* sollte der ``Port 10000`` freigegeben werden.
 
 > Die Anmeldung geschieht als Administrator ``root`` mit zugehörigem Passwort.
+
+---
 
 ### Screenshot
 
