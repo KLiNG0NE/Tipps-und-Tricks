@@ -53,6 +53,8 @@ https://<Deine-Server-IP>:10000
 
 > Bei einer vorhandenen *Firewall* sollte der ``Port 10000`` freigegeben werden.
 
+> Die Anmeldung geschieht als ``Administrator`` mit zugehörigem Passwort.
+
 ### Screenshot
 
 ![Screenshot](screenshot-webmin.jxl)
