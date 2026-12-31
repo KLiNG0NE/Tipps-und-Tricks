@@ -19,19 +19,39 @@
 
 ### Installation
 
-#### Automatische Installation per Skript
+#### Installation per Skript-Unterstützung
 
-Zunächst wird das Installations-Skript heruntergeladen:
+##### Repository
 
-```
+Zunächst wird das Skript zur Aktivierung des Repositorys heruntergeladen:
+
+```bash
 curl -o webmin-setup-repo.sh https://raw.githubusercontent.com/webmin/webmin/master/webmin-setup-repo.sh
 ```
 
 Anschließend wird es ausgeführt:
 
-```
+```bash
 sudo sh webmin-setup-repo.sh
 ```
+
+##### Installation
+
+Nun kann *webmin* per ``apt-get`` installiert werden:
+
+```bash
+sudo apt-get install webmin --install-recommends
+```
+
+### Webmin WebUI aufrufen
+
+Nun kann die grafische Benutzeroberfläche im Browser aufgerufen werden:
+
+```bash
+https://<Deine-Server-IP>:10000
+```
+
+> Bei einer vorhandenen *Firewall* sollte der ``Port 10000`` freigegeben werden.
 
 ### Screenshot
 
