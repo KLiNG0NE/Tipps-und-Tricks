@@ -58,8 +58,9 @@ C:\Users\%USERNAME%\AppData\Local\YaCy\DATA\SETTINGS\yacy.conf
 
 ---
 
-[KLiNG0NE][kling] | [Tipps und Tricks][tut] | [Netzwerk][netzwerk]
+[KLiNG0NE][kling] | [Tipps und Tricks][tut] | [Netzwerk][netzwerk] | [YaCy][yacy]
 
 [kling]: https://github.com/kling0ne/ "github.com/kling0ne"
 [tut]: https://github.com/kling0ne/Tipps-und-Tricks/
 [netzwerk]: https://github.com/kling0ne/Tipps-und-Tricks/tree/main/Netzwerk
+[yacy]: https://github.com/kling0ne/Tipps-und-Tricks/tree/main/Netzwerk/YaCy
