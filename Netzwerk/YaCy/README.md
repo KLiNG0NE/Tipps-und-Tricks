@@ -15,7 +15,10 @@
     <td>Download:</td><td><a href="https://yacy.net/download_installation/" title="https://yacy.net">yacy.net</a></td>
   </tr>
   <tr>
-    <td>Aktuelle Version:</td><td>v1.942 (2026-08-15)</td>
+    <td>Aktuelle Version:</td><td>v1.942</td>
+  </tr>
+  <tr>
+    <td>Veröffentlicht:</td><td>2026-08-15</td>
   </tr>
   <tr>
     <td>Entwickler:</td><td>Michael Christen</td>
