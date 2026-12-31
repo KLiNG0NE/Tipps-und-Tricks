@@ -7,12 +7,28 @@
 
 [^1]: Der Name stammt ursprünglich von *"Yet another Cyberspace",* ausgesprochen wie englisch *"ya see".*
 
-- Website: [yacy.net](https://yacy.net/ "https://yacy.net")
-- Download: [yacy.net](https://yacy.net/download_installation/ "https://yacy.net")
-- Aktuelle Version: v1.942 (2026-08-15)
-- Entwickler: Michael Christen
-- Erscheinungsjahr: 2004
-- Lizenz: GPL
+<table>
+  <tr>
+    <td>Website:</td><td><a href="https://yacy.net/" title="https://yacy.net">yacy.net</a></td>
+  </tr>
+  <tr>
+    <td>Download:</td><td><a href="https://yacy.net/download_installation/" title="https://yacy.net">yacy.net</a></td>
+  </tr>
+  <tr>
+    <td>Aktuelle Version:</td><td>v1.942 (2026-08-15)</td>
+  </tr>
+  <tr>
+    <td>Entwickler:</td><td>Michael Christen</td>
+  </tr>
+  <tr>
+    <td>Erscheinungsjahr:</td><td>2004</td>
+  </tr>
+  <tr>
+    <td>Lizenz:</td><td>GPL</td>
+  </tr>
+</table>
+
+---
 
 ## Installations-Ordner
 
