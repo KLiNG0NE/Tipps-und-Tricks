@@ -75,6 +75,8 @@ C:\Users\%USERNAME%\AppData\Local\YaCy\DATA\SETTINGS\yacy.conf
 
 - promoteChatPageGreeting
 
+*Quelle:* [yacy.net](https://yacy.net/operation/yacy_conf/ "https://yacy.net")
+
 ---
 
 [KLiNG0NE][kling] | [Tipps und Tricks][tut] | [Netzwerk][netzwerk] | [YaCy][yacy]
