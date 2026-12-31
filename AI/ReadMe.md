@@ -84,6 +84,8 @@ Mit diesen Programmen ist es besonders einfach, den Einstig in die Welt der AI z
   Lokale KI
 * [Strata](https://github.com/Niko1221/Strata)  
   Kann besonders große Modelle auf Grafikkarten betreiben, die eigentlich dafür zu wenig Speicher besitzen. Schnelle Token-Generierung.
+* [seppia](https://github.com/sfumato-ai/seppia)  
+  Besonders leistungsfähig, unterstützt nur best. Modelle.
 
 ---
 
