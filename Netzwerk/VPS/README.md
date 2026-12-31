@@ -58,3 +58,5 @@ https://<Deine-Server-IP>:10000
 ### Screenshot
 
 ![Screenshot](screenshot-webmin.jxl)
+
+*Screenshot: 2026-12-12*
