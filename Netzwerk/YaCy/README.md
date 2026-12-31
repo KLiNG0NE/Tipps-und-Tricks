@@ -67,7 +67,7 @@ YaCyLogo_120ppi.png
 
 ## Einstellungen
 
-Viele Einstellungen können in der Datei "yacy.conf" vorgenommen werden. Sie befindet sich in folgendem Ordner:
+Viele Einstellungen können in der Datei ``yacy.conf`` vorgenommen werden. Sie befindet sich in folgendem Ordner:
 
 ```
 %LOCALAPPDATA%\YaCy\DATA\SETTINGS\yacy.conf
