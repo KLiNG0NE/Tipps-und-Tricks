@@ -15,6 +15,22 @@
   </tr>
 </table>
 
+### Installation
+
+#### Automatische Installation per Skript
+
+Zunächst wird das Installations-Skript heruntergeladen:
+
+```
+curl -o webmin-setup-repo.sh https://raw.githubusercontent.com/webmin/webmin/master/webmin-setup-repo.sh
+```
+
+Anschließend wird es ausgeführt:
+
+```
+sudo sh webmin-setup-repo.sh
+```
+
 ### Screenshot
 
 ![Screenshot](screenshot-webmin.jxl)
