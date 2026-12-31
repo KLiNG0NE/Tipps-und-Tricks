@@ -57,7 +57,7 @@
 %LOCALAPPDATA%\YaCy\stopYACY.bat
 ```
 
-## Logo
+## Logos
 
 ```
 %LOCALAPPDATA%\YaCy\htroot\env\grafics
@@ -73,7 +73,9 @@ YaCyLogo_120ppi.png
 
 ### Wichtige Einstellungen
 
-- promoteChatPageGreeting
+| Bezeichnung | Standardwert | Hinweise |
+|---|---|---|
+| promoteChatPageGreeting | Private Chat with Your Own Knowledge | Chatseite - Begrüßungstext |
 
 *Quelle:* [yacy.net](https://yacy.net/operation/yacy_conf/ "https://yacy.net")
 
