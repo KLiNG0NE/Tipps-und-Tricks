@@ -1,4 +1,7 @@
-# VPS
+
+# Tipps-und-Tricks / Netzwerk / VPS
+
+Tipps und Tricks für Computer und Internet
 
 ## Virtual Private Server
 
