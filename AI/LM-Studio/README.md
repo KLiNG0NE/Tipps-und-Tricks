@@ -16,8 +16,61 @@ LM Studio ist ein Programm, mit dem du große Sprachmodelle auf deinem eigenen C
 | Open Source | ❌ |
 | Lizenz    | [Terms of Service](https://lmstudio.ai/app-terms) |
 
+---
+
+## Übersicht
+
+- [lms --help](#lms---help)
+- [Screenshot](#screenshot)
+
+---
+
+## lms --help
+
+```bash
+lms --help
+Usage: lms [options] [command]
+
+Local models
+   chat               Start an interactive chat with a model
+   get                Search and download local models or Hub artifacts
+   load               Load a model
+   unload             Unload a model
+   ls                 List the models available on disk
+   ps                 List the models currently loaded in memory
+   import             Import a model file into LM Studio
+
+Serve
+   server             Commands for managing the local server
+   log                Log incoming and outgoing messages
+
+Remote Instances
+   link               Commands for managing LM Link
+
+Runtime
+   runtime            Manage and update the inference runtime
+
+Develop & Publish (Beta)
+   clone              Clone an artifact from LM Studio Hub to a local folder
+   push               Uploads the artifact in the current folder to LM Studio Hub
+   dev                Starts a plugin dev server in the current folder
+   login              Authenticate with LM Studio
+   logout             Log out of LM Studio
+   whoami             Check the current authentication status
+```
+
 ## Screenshot
 
 ![Screenshot](screenshot.png)
 
-*Screenshot*
+*Screenshot: 2026-12*
+
+
+
+
+
+
+
+
+
+
