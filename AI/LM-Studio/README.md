@@ -27,7 +27,7 @@ LM Studio ist ein Programm, mit dem du große Sprachmodelle auf deinem eigenen C
 
 ## lms --help
 
-```bash
+```bat
 lms --help
 Usage: lms [options] [command]
 
