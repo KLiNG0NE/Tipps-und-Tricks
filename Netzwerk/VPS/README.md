@@ -72,6 +72,17 @@ Bei lokaler Installation z. B. ``https://127.0.0.1:10000``.
 
 ### E-Mail einrichten
 
+Webmin -> Webmin konfigurieren -> Mail einrichten
+
+#### Externer E-Mail-Anbieter
+
+
+Bei externen Anbietern müssen viele Einstellungen angepasst werden.
+
+Eine Test-Mail abzusenden ist immer empfehlenswert.
+
+
+
 ---
 
 ### Screenshot
