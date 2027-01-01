@@ -1,0 +1,48 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ]
+    },
+    "time": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-time",
+        "--local-timezone=Europe/Berlin"
+      ]
+    },
+    "Context7": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp",
+        "--api-key",
+        "{Dein-API-Key}"
+      ]
+    },
+    "filesystem_mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "C:/AI/Workspace"
+      ]
+    },
+    "weather": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@dangahagan/weather-mcp@latest"
+      ],
+      "env": {
+        "ENABLED_TOOLS": "basic",
+        "CACHE_MAX_SIZE": "2048",
+        "LOG_LEVEL": "1",
+        "WEATHER_UNITS": "metric",
+        "WEATHER_TIME_FORMAT": "24h"
+      }
+    }
+  }
+}
