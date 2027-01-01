@@ -1,6 +1,13 @@
 
 # Tipps-und-Tricks / Netzwerk
 
+Tipps und Tricks für Computer und Internet.
+
+---
+
+## Übersicht
+
+- [VPS](VPS/README.md) – Virtual Private Server (engl. für Virtueller privater Server)
 - [YaCy](YaCy/README.md) - Suchmaschine
 
 ---
