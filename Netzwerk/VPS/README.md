@@ -70,6 +70,10 @@ Bei lokaler Installation z. B. ``https://127.0.0.1:10000``.
 
 ---
 
+### E-Mail einrichten
+
+---
+
 ### Screenshot
 
 ![Screenshot](screenshot-webmin.jxl)
