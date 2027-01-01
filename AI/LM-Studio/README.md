@@ -30,6 +30,8 @@ LM Studio ist ein Programm, mit dem du große Sprachmodelle auf deinem eigenen C
 
 *MCP* ist die Abkürzung für *Model Context Protokoll*. Damit werden *LM Studio* externe Tools via lokalen oder online MCP-Servern zur Verfügung gestellt.
 
+### Beispielkonfiguration
+
 Eine Beispielkonfiguration im passenden JSON-Format für *LM-Studio* kann hier eingesehen werden: [mcp.json](mcp.json)
 
 ## lms --help
