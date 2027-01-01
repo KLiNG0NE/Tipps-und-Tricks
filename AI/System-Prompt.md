@@ -7,7 +7,7 @@
 
 ## Kopiervorlage
 
-Hier ist eine englische Kopiervorlage für *Code-Programmierung:*
+Hier ist eine englische Kopiervorlage für *Code-Programmierung* von Websites und AutoHotkey V2:
 
 ```md
 # Coding Agent – System Prompt
