@@ -32,7 +32,7 @@ LM Studio ist ein Programm, mit dem du große Sprachmodelle auf deinem eigenen C
 
 ### Beispielkonfiguration
 
-Eine Beispielkonfiguration im passenden JSON-Format für *LM-Studio* kann hier eingesehen werden: [mcp.json](mcp.json)
+Eine Beispielkonfiguration im passenden JSON-Format für *LM-Studio* kann hier eingesehen/heruntergeladen werden: [mcp.json](mcp.json)
 
 ## lms --help
 
