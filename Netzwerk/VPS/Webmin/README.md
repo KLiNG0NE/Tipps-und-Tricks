@@ -18,13 +18,20 @@ Tipps und Tricks für Computer und Internet
   </tr>
 </table>
 
+## Übersicht
+
+- [webmin](webmin)
+  - [Installation](#installation)
+  - [Webmin – WebUI aufrufen](#webmin-webui-aufrufen)
+  - [E-Mail-Versand einrichten](#e-mail-versand-einrichten)
+
 ---
 
-### Installation
+## Installation
 
-#### Installation per Skript-Unterstützung
+### Installation per Skript-Unterstützung
 
-##### Repository
+#### Repository
 
 Zunächst wird das Skript zur Aktivierung des Repositorys heruntergeladen:
 
@@ -38,7 +45,7 @@ Anschließend wird es ausgeführt:
 sudo sh webmin-setup-repo.sh
 ```
 
-##### Installation
+#### Installation
 
 Nun kann *webmin* per ``apt-get`` installiert werden:
 
@@ -48,7 +55,7 @@ sudo apt-get install webmin --install-recommends
 
 ---
 
-### Webmin – WebUI aufrufen
+## Webmin – WebUI aufrufen
 
 Nun kann die grafische Benutzeroberfläche im Browser aufgerufen werden:
 
@@ -68,13 +75,13 @@ Bei lokaler Installation z. B. ``https://127.0.0.1:10000``.
 
 ---
 
-### E-Mail-Versand einrichten
+## E-Mail-Versand einrichten
 
 Damit Webmin E-Mail Nachrichten versenden kann, richten wir einen E-Mail-Anbieter ein:
 
 Webmin → Webmin-Konfiguration → E-Mail-Versand
 
-#### Externer E-Mail-Anbieter
+### Externer E-Mail-Anbieter
 
 Für Privatanwendur und kleinere Unternehmen ist es meist einfacher, einen externen E-Mail-Anbieter zu nutzen, als einen eigenen Mail-Server zu betreiben.
 
@@ -113,7 +120,7 @@ SMTP-Authentifizierung: Login
 
 ---
 
-### Screenshot
+## Screenshot
 
 ![Screenshot](screenshot-webmin.jxl)
 
