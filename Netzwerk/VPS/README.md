@@ -18,3 +18,4 @@ Tipps und Tricks für Computer und Internet
 [tut]: https://github.com/kling0ne/Tipps-und-Tricks/
 [netzwerk]: https://github.com/kling0ne/Tipps-und-Tricks/tree/main/Netzwerk/
 [vps]: https://github.com/kling0ne/Tipps-und-Tricks/tree/main/Netzwerk/VPS/
+https://github.com/KLiNG0NE/Tipps-und-Tricks/blob/main/Netzwerk/VPS/README.md
