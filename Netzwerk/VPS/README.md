@@ -124,4 +124,4 @@ SMTP-Authentifizierung: Login
 
 ![Screenshot](screenshot-webmin.jxl)
 
-*Screenshot: 2026-12-12*
+*Screenshot: 2026-12-30*
