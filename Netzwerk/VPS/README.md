@@ -76,6 +76,16 @@ Webmin -> Webmin konfigurieren -> Mail einrichten
 
 #### Externer E-Mail-Anbieter
 
+Lokaler Mailserver ||
+---|---
+**E-Mail versenden über** ||
+Per SMTP an externen Mailserver | ``smtp.example.org``
+**SMTP-Port** ||
+Portnummer angeben | ``587``
+**SMTP-SSL-Verschlüsselung verwenden** ||
+Auswahl | Mit STARTTLS umschalten
+**Authentifizierung am SMTP-Server** ||
+Anmelden als ``mail@example.org`` | mit Passwort ``********``
 
 Bei externen Anbietern müssen viele Einstellungen angepasst werden.
 
