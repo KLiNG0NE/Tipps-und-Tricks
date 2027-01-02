@@ -3,7 +3,7 @@
 
 ![Logo](ternary-bonsai.png)
 
-Ich habe die offiziellen Empfehlungen aus dem Model Card / den PrismML-Docs recherchiert. Hier sind die empfohlenen Einstellungen für **Ternary Bonsai 2.5 27B** in LM Studio:
+Hier sind die empfohlenen Einstellungen für **Ternary Bonsai 2.5 27B:**
 
 ## Sampling-Parameter (offiziell empfohlen)
 
