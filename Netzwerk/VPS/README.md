@@ -99,7 +99,16 @@ Bei externen Anbietern müssen viele Einstellungen angepasst werden.
 
 Eine Test-Mail abzusenden ist immer empfehlenswert.
 
+###### Testmail - Beispiel
 
+```
+Dies ist eine Testnachricht von Webmin, die mit den folgenden Einstellungen gesendet wurde:
+
+Mailserver:
+Gesendet über: smtp.example.org
+SMTP-Anmeldung: mail@example.org
+SMTP-Authentifizierung: Login
+```
 
 ---
 
