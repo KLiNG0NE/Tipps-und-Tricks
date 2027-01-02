@@ -93,6 +93,8 @@ Auswahl | Login
 Adresse | ``mail@example.org``
 Anzeigename | ``Webmin``
 
+Bei einigen E-Mail-Anbietern müssen die Mail-Adresse von Authentifizierung und Absender identisch sein.
+
 Bei externen Anbietern müssen viele Einstellungen angepasst werden.
 
 Eine Test-Mail abzusenden ist immer empfehlenswert.
