@@ -86,6 +86,8 @@ Webmin → Webmin-Konfiguration → E-Mail-Versand
 
 Für Privatanwendur und kleinere Unternehmen ist es meist einfacher, einen externen E-Mail-Anbieter zu nutzen, als einen eigenen Mail-Server zu betreiben.
 
+###### Beispiel-Konfiguration
+
 Lokaler Mailserver ||
 ---|---
 **E-Mail versenden über** ||
