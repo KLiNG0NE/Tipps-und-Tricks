@@ -5,7 +5,7 @@ Tipps und Tricks für Computer und Internet
 
 ## Webmin
 
-*Webmin* dient zur grafischen Verwaltung des Servers.
+*Webmin* dient zur grafischen Verwaltung (Administration) eines Servers.
 
 ![Logo](webmin.png)
 
