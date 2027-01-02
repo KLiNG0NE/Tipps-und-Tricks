@@ -77,7 +77,7 @@ Bei lokaler Installation z. B. ``https://127.0.0.1:10000``.
 
 ### E-Mail-Versand einrichten
 
-Damit Webmin E-Mail Nachrichten versenden kann, richten einen externen E-Mail-Anbieter ein:
+Damit Webmin E-Mail Nachrichten versenden kann, richten wir einen E-Mail-Anbieter ein:
 
 Webmin → Webmin-Konfiguration → E-Mail-Versand
 
