@@ -12,10 +12,11 @@ Tipps und Tricks für Computer und Internet
 
 ---
 
-[KLiNG0NE][kling] | [Tipps und Tricks][tut] | [Netzwerk][netzwerk] | VPS
+[KLiNG0NE][kling] | [Tipps und Tricks][tut] | [Netzwerk][netzwerk] | [VPS](vps)
 
 [kling]: https://github.com/kling0ne/ "github.com/kling0ne"
 [tut]: https://github.com/kling0ne/Tipps-und-Tricks/
 [netzwerk]: https://github.com/kling0ne/Tipps-und-Tricks/tree/main/Netzwerk/
-[vps]: https://github.com/kling0ne/Tipps-und-Tricks/tree/main/Netzwerk/VPS/
+[vps]: README.md
+https://github.com/kling0ne/Tipps-und-Tricks/tree/main/Netzwerk/VPS/
 https://github.com/KLiNG0NE/Tipps-und-Tricks/blob/main/Netzwerk/VPS/README.md
