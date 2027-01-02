@@ -107,6 +107,7 @@ Dies ist eine Testnachricht von Webmin, die mit den folgenden Einstellungen gese
 Mailserver:
 Gesendet über: smtp.example.org
 SMTP-Anmeldung: mail@example.org
+Portnummer: 587
 SMTP-Authentifizierung: Login
 ```
 
