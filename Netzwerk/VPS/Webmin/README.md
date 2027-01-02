@@ -56,7 +56,9 @@ sudo apt-get install webmin --install-recommends
 
 ## Webmin – WebUI aufrufen
 
-Nun kann die grafische Benutzeroberfläche im Browser aufgerufen werden:
+![Webmin-Anmeldung](webmin-login.png)
+
+Die grafische Benutzeroberfläche kann mit Port ``10000`` im Browser aufgerufen werden:
 
 ```bash
 https://<Deine-Server-IP>:10000
