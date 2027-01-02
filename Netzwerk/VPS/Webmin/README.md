@@ -125,3 +125,12 @@ SMTP-Authentifizierung: Login
 ![Screenshot](screenshot-webmin.jxl)
 
 *Screenshot: 2026-12-30*
+
+---
+
+[KLiNG0NE][kling] | [Tipps und Tricks][tut] | [Netzwerk][netzwerk] | [VPS][vps] | Webmin
+
+[kling]: https://github.com/kling0ne/ "github.com/kling0ne"
+[tut]: https://github.com/kling0ne/Tipps-und-Tricks/
+[netzwerk]: https://github.com/kling0ne/Tipps-und-Tricks/tree/main/Netzwerk/
+[vps]: https://github.com/kling0ne/Tipps-und-Tricks/tree/main/Netzwerk/VPS/
