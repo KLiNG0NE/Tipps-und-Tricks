@@ -85,7 +85,8 @@ Portnummer angeben | ``587``
 **SMTP-SSL-Verschlüsselung verwenden** ||
 Auswahl | Mit STARTTLS umschalten
 **Authentifizierung am SMTP-Server** ||
-Anmelden als ``mail@example.org`` | mit Passwort ``********``
+Anmelden als | ``mail@example.org``
+mit Passwort | ``********``
 **SMTP-Authentifizierungsmethode**||
 Auswahl | Login
 **Absenderadresse für Webmin-E-Mails**||
