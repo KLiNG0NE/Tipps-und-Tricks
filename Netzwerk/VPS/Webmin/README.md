@@ -1,7 +1,9 @@
 
-# Tipps-und-Tricks/Netzwerk/VPS/
+# Tipps-und-Tricks / Netzwerk / VPS / Webmin
 
-## webmin
+Tipps und Tricks für Computer und Internet
+
+## Webmin
 
 *Webmin* dient zur grafischen Verwaltung des Servers.
 
