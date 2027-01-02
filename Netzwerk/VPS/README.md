@@ -5,6 +5,11 @@ Tipps und Tricks für Computer und Internet
 
 ## Virtual Private Server
 
+- [webmin](webmin)
+  - [Installation](#installation)
+  - [Webmin – WebUI aufrufen](#webmin--webui-aufrufen)
+  - [E-Mail-Versand einrichten](#e-mail-versand-einrichten)
+
 ## webmin
 
 *Webmin* dient zur grafischen Verwaltung des Servers.
@@ -50,7 +55,7 @@ sudo apt-get install webmin --install-recommends
 
 ---
 
-### Webmin WebUI aufrufen
+### Webmin – WebUI aufrufen
 
 Nun kann die grafische Benutzeroberfläche im Browser aufgerufen werden:
 
@@ -70,11 +75,15 @@ Bei lokaler Installation z. B. ``https://127.0.0.1:10000``.
 
 ---
 
-### E-Mail einrichten
+### E-Mail-Versand einrichten
 
-Webmin → Webmin konfigurieren → Mail einrichten
+Damit Webmin E-Mail Nachrichten versenden kann, richten einen externen E-Mail-Anbieter ein:
+
+Webmin → Webmin-Konfiguration → E-Mail-Versand
 
 #### Externer E-Mail-Anbieter
+
+Für Privatanwendur und kleinere Unternehmen ist es meist einfacher, einen externen E-Mail-Anbieter zu nutzen, als einen eigenen Mail-Server zu betreiben.
 
 Lokaler Mailserver ||
 ---|---
