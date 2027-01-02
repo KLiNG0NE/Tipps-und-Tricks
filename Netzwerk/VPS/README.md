@@ -7,7 +7,7 @@ Tipps und Tricks für Computer und Internet
 
 - [webmin](webmin)
   - [Installation](#installation)
-  - [Webmin – WebUI aufrufen](#webmin--webui-aufrufen)
+  - [Webmin – WebUI aufrufen](#webmin-webui-aufrufen)
   - [E-Mail-Versand einrichten](#e-mail-versand-einrichten)
 
 ## webmin
