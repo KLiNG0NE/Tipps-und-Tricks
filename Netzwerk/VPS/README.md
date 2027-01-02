@@ -12,7 +12,7 @@ Tipps und Tricks für Computer und Internet
 
 ---
 
-[KLiNG0NE][kling] | [Tipps und Tricks][tut] | [Netzwerk][netzwerk] | [VPS](vps)
+[KLiNG0NE][kling] | [Tipps und Tricks][tut] | [Netzwerk][netzwerk] | [VPS][vps]
 
 [kling]: https://github.com/kling0ne/ "github.com/kling0ne"
 [tut]: https://github.com/kling0ne/Tipps-und-Tricks/
