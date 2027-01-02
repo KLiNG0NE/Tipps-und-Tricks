@@ -88,7 +88,9 @@ Auswahl | Mit STARTTLS umschalten
 Anmelden als ``mail@example.org`` | mit Passwort ``********``
 **SMTP-Authentifizierungsmethode**||
 Auswahl | Login
-
+**Absenderadresse für Webmin-E-Mails**||
+Adresse | ``mail@example.org``
+Anzeigename | ``Webmin``
 
 Bei externen Anbietern müssen viele Einstellungen angepasst werden.
 
