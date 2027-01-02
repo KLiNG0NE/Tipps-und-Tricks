@@ -86,6 +86,9 @@ Portnummer angeben | ``587``
 Auswahl | Mit STARTTLS umschalten
 **Authentifizierung am SMTP-Server** ||
 Anmelden als ``mail@example.org`` | mit Passwort ``********``
+**SMTP-Authentifizierungsmethode**||
+Auswahl | Login
+
 
 Bei externen Anbietern müssen viele Einstellungen angepasst werden.
 
