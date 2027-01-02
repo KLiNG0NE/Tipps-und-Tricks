@@ -11,3 +11,9 @@ Tipps und Tricks für Computer und Internet
   - [E-Mail-Versand einrichten](Webmin/README.md#e-mail-versand-einrichten)
 
 ---
+
+[KLiNG0NE][kling] | [Tipps und Tricks][tut] | [Netzwerk][netzwerk] | VPS
+
+[kling]: https://github.com/kling0ne/ "github.com/kling0ne"
+[tut]: https://github.com/kling0ne/Tipps-und-Tricks/
+[netzwerk]: https://github.com/kling0ne/Tipps-und-Tricks/tree/main/Netzwerk/
